@@ -231,6 +231,15 @@
     "blurb": "港股「人形机器人第一股」（9880.HK），2026 年 6 月以消费级品牌「优世界」切入情感陪伴：U1 系列 88 自由度、医用级硅胶皮肤、Resonance-LM 情感大模型，订单破 1.3 万台。",
     "timeline": [
       {
+        "id": "2026-11-27-ubtech-xinfenglong-qq",
+        "date": "2026-11-27",
+        "title": "优必选优世界业务注入新锋龙：仿生人面部舵机已量产，2027 年布局电子皮肤",
+        "source": "腾讯新闻",
+        "sourceUrl": "https://news.qq.com/rain/a/20261127A0EKQK00",
+        "score": 72,
+        "eventId": "ubtech-xinfenglong-uworld"
+      },
+      {
         "id": "2026-11-19-ubtech-u1-delivery-sohu",
         "date": "2026-11-19",
         "title": "优必选的美女帅哥们，想进家门再等等：U1 交付落差与产能瓶颈复盘",
@@ -876,6 +885,24 @@
     ],
     "blurb": "清华系团队，N2 以 3.99 万低价+连续后空翻破圈，仿生命线「小诺」（32 面部自由度、铂金硅胶）曾登春晚；「小月」001 号京东首拍 11.08 万元。",
     "timeline": [
+      {
+        "id": "2026-11-27-noetix-xiaoyue-chtf-southcn",
+        "date": "2026-11-27",
+        "title": "松延动力仿生机器人「小月」亮相高交会，口形眼神多模态表达引关注",
+        "source": "南方网",
+        "sourceUrl": "https://news.southcn.com/node_54a44f01a2/20b51325a2.shtml",
+        "score": 74,
+        "eventId": "noetix-xiaoyue-chtf-2026"
+      },
+      {
+        "id": "2026-11-27-noetix-xiaoyue-chtf-qq",
+        "date": "2026-11-27",
+        "title": "高交会观察：「小月」循声转头、眨眼蹙眉，松延动力 OTA V3.2.0 开放云平台群控",
+        "source": "腾讯新闻",
+        "sourceUrl": "https://news.qq.com/rain/a/20261127A0HCVB00",
+        "score": 68,
+        "eventId": "noetix-xiaoyue-chtf-2026"
+      },
       {
         "id": "2026-11-19-noetix-ipo-hkex-ifengweekly",
         "date": "2026-11-19",
