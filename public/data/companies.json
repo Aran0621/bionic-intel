@@ -1815,5 +1815,78 @@
         "eventId": "yanxi-funding"
       }
     ]
+  },
+  {
+    "id": "guangzhui",
+    "name": "光锥交互",
+    "nameEn": "Guangzhui Interaction",
+    "region": "中国 · 北京怀柔",
+    "founded": "2025-08",
+    "tier": "扩展关注",
+    "focus": "触觉交互型仿生情感机器人 / 硅胶电子皮肤 / 实时交互平台",
+    "products": [
+      "小唯（触觉交互型仿生情感机器人）",
+      "硅胶电子皮肤（TENG 摩擦纳米发电）",
+      "GEEKROS 实时交互平台",
+      "PolyFace X 文旅仿生情感机器人"
+    ],
+    "website": null,
+    "channels": [],
+    "keywords": [
+      "光锥交互",
+      "小唯",
+      "GEEKROS",
+      "PolyFace",
+      "电子皮肤",
+      "TENG"
+    ],
+    "blurb": "中科院/北大青年团队创立的怀柔企业，主打「触觉+情感交互」差异化：小唯面部 37 自由度（线驱为主电驱为辅）、半身 84 自由度，硅胶电子皮肤采用王中林院士团队 TENG 技术实现自供电触觉感知——轻触脸颊即可识别部位并反馈神态，为国内 TENG 在高仿生人脸机器人上的首次应用。半身版预售 6.98 万元起、全身版 9.98 万元起。创始人刘子康，首席工程师刘展硕。",
+    "timeline": [
+      {
+        "id": "2026-11-24-guangzhui-xiaowei-hsc-gov",
+        "date": "2026-11-24",
+        "title": "怀柔科学城官方发布：光锥交互仿生机器人「小唯」亮相，预售价半身版 6.98 万元起",
+        "source": "怀柔科学城（官方）",
+        "sourceUrl": "https://hsc.beijing.gov.cn/hsc/ywdt8/zxdt72/2026112415463781234/index.shtml",
+        "score": 80,
+        "eventId": "guangzhui-xiaowei-launch"
+      },
+      {
+        "id": "2026-11-23-guangzhui-xiaowei-sciencenet",
+        "date": "2026-11-23",
+        "title": "科学网：光锥交互「小唯」仿生情感机器人亮相，同一张硅胶面皮既能做表情又能感知触摸",
+        "source": "科学网",
+        "sourceUrl": "https://news.sciencenet.cn/htmlnews/2026/11/575159.shtm",
+        "score": 74,
+        "eventId": "guangzhui-xiaowei-launch"
+      },
+      {
+        "id": "2026-11-23-guangzhui-xiaowei-launch-bjd",
+        "date": "2026-11-23",
+        "title": "北京日报：怀柔企业光锥交互推出仿生情感机器人「小唯」，身着汉服亮相、预售 6.98 万元起",
+        "source": "北京日报",
+        "sourceUrl": "https://peking.bjd.com.cn/content/s6b03d71be4b039a8e2f3f19e.html",
+        "score": 70,
+        "eventId": "guangzhui-xiaowei-launch"
+      },
+      {
+        "id": "2026-11-22-guangzhui-xiaowei-stdaily",
+        "date": "2026-11-22",
+        "title": "光锥交互发布触觉交互型仿生情感机器人「小唯」：半身 84 自由度，硅胶电子皮肤可感知触摸",
+        "source": "科技日报",
+        "sourceUrl": "https://www.stdaily.com/web/gdxw/2026-11/22/content_617358.html",
+        "score": 80,
+        "eventId": "guangzhui-xiaowei-launch"
+      },
+      {
+        "id": "2026-11-22-guangzhui-xiaowei-guandian",
+        "date": "2026-11-22",
+        "title": "光锥交互「小唯」开启预售：半身版 6.98 万元起、全身版 9.98 万元起",
+        "source": "观点网",
+        "sourceUrl": "https://www.guandian.cn/m/show/631186",
+        "score": 72,
+        "eventId": "guangzhui-xiaowei-launch"
+      }
+    ]
   }
 ]
