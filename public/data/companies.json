@@ -231,6 +231,15 @@
     "blurb": "港股「人形机器人第一股」（9880.HK），2026 年 6 月以消费级品牌「优世界」切入情感陪伴：U1 系列 88 自由度、医用级硅胶皮肤、Resonance-LM 情感大模型，订单破 1.3 万台。",
     "timeline": [
       {
+        "id": "2026-12-07-ubtech-u1-delivery-36kr-forecast",
+        "date": "2026-12-07",
+        "title": "36氪：优世界 U1 全渠道预售破 1.3 万台，管理层全年实际交付预期仅 1500-2000 台",
+        "source": "36氪",
+        "sourceUrl": "https://m.36kr.com/p/4092917927395846",
+        "score": 64,
+        "eventId": "ubtech-u1-delivery"
+      },
+      {
         "id": "2026-11-27-ubtech-xinfenglong-qq",
         "date": "2026-11-27",
         "title": "优必选优世界业务注入新锋龙：仿生人面部舵机已量产，2027 年布局电子皮肤",
@@ -1075,6 +1084,15 @@
     "blurb": "「有温度的人形机器人」B 端路线代表：夏澜系列 29+ 主动自由度、自研情商模型与「巨号」交互平台，客户覆盖政务、银行、电网、央国企，成立一年揽 4 亿元订单。",
     "timeline": [
       {
+        "id": "2026-12-09-digit-xialan-nanjing-tourism-njgov",
+        "date": "2026-12-09",
+        "title": "南京发布「人工智能+文旅」双清单，夏澜 R03 仿生机器人入选 12 家路演企业",
+        "source": "南京市人民政府官网",
+        "sourceUrl": "https://www.nanjing.gov.cn/njxx/202612/t20261209_6059818.html",
+        "score": 64,
+        "eventId": "digit-xialan-nanjing-tourism"
+      },
+      {
         "id": "2026-12-03-digit-xialan-r03-chtf-sohu",
         "date": "2026-12-03",
         "title": "数字华夏夏澜 R03 亮相高交会：全托管无人值守接待，近期完成亿元级战略轮融资",
@@ -1513,6 +1531,15 @@
     "blurb": "21 年表情机器人老兵：Ameca 以 25 个面部电机与 Tritium 云平台成为全球认知度最高的机器人面孔，部署 200+ 台于迪拜未来博物馆、Sphere 等，2024 年底完成 1000 万美元 A 轮。",
     "timeline": [
       {
+        "id": "2026-12-10-ameca-koid-hub-nyc-kraneshares",
+        "date": "2026-12-10",
+        "title": "Ameca 将于 12 月 14 日起亮相纽约 SoHo 人形机器人展厅 KOID HUB",
+        "source": "KraneShares（官方通稿）",
+        "sourceUrl": "https://kraneshares.com/koid-hub-now-open-in-soho-nyc-where-humans-meet-robots/",
+        "score": 54,
+        "eventId": "ameca-koid-hub-nyc"
+      },
+      {
         "id": "2026-11-16-ea-muse-wow-signal-nme",
         "date": "2026-11-16",
         "title": "Muse 巡演把 Ameca 搬上舞台：机器人参与演唱《Kill Or Be Killed》，欧洲巡演持续到 2027",
@@ -1842,6 +1869,15 @@
     ],
     "blurb": "中科院/北大青年团队创立的怀柔企业，主打「触觉+情感交互」差异化：小唯面部 37 自由度（线驱为主电驱为辅）、半身 84 自由度，硅胶电子皮肤采用王中林院士团队 TENG 技术实现自供电触觉感知——轻触脸颊即可识别部位并反馈神态，为国内 TENG 在高仿生人脸机器人上的首次应用。半身版预售 6.98 万元起、全身版 9.98 万元起。创始人刘子康，首席工程师刘展硕。",
     "timeline": [
+      {
+        "id": "2026-12-08-guangzhui-xiaowei-ce-ecdaily",
+        "date": "2026-12-08",
+        "title": "经济日报：北京 AI 产业观察提及光锥交互「小唯」，硅胶电子皮肤触觉交互获央媒关注",
+        "source": "经济日报·中国经济网",
+        "sourceUrl": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261208_3322824.shtml",
+        "score": 70,
+        "eventId": "guangzhui-xiaowei-launch"
+      },
       {
         "id": "2026-11-24-guangzhui-xiaowei-hsc-gov",
         "date": "2026-11-24",

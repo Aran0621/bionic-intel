@@ -2,14 +2,15 @@
   {
     "id": "guangzhui-xiaowei-launch",
     "title": "怀柔科学城官方发布：光锥交互仿生机器人「小唯」亮相，预售价半身版 6.98 万元起",
-    "date": "2026-11-24",
+    "date": "2026-12-08",
     "heat": 99,
-    "reportCount": 5,
+    "reportCount": 6,
     "sources": [
       "怀柔科学城（官方）",
       "科技日报",
       "科学网",
       "观点网",
+      "经济日报·中国经济网",
       "北京日报"
     ],
     "companies": [
@@ -77,6 +78,21 @@
         "collectedAt": "2026-11-24"
       },
       {
+        "id": "2026-12-08-guangzhui-xiaowei-ce-ecdaily",
+        "date": "2026-12-08",
+        "source": "经济日报·中国经济网",
+        "sourceUrl": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261208_3322824.shtml",
+        "score": 70,
+        "eventId": "guangzhui-xiaowei-launch",
+        "companies": [
+          "guangzhui"
+        ],
+        "title": "经济日报：北京 AI 产业观察提及光锥交互「小唯」，硅胶电子皮肤触觉交互获央媒关注",
+        "summary": "经济日报报道《海量数据淬炼智脑》（记者韩秉志）盘点北京人工智能产业：北京人形机器人创新中心亦庄基地已累计交付近 3 万小时高质量训练数据；截至 10 月底北京累计完成 325 款生成式 AI 大模型备案，居全国首位；9 月启动词元经济高地建设。文中将光锥交互「小唯」作为「新的交互方式和产品形态」代表案例：创始人刘子康轻触小唯脸颊，搭载摩擦纳米发电机（TENG）技术的电子皮肤感知触碰信号后，机器人随之呈现动态表情，实现人机触觉交互。",
+        "reason": "中央党报产业综述将「小唯」选为北京 AI 新产品形态代表，小唯发布事件获得 S 级央媒背书。",
+        "collectedAt": "2026-12-10"
+      },
+      {
         "id": "2026-11-23-guangzhui-xiaowei-launch-bjd",
         "date": "2026-11-23",
         "source": "北京日报",
@@ -96,9 +112,9 @@
   {
     "id": "ubtech-u1-delivery",
     "title": "财闻独家：U1 官宣 9 月 16 日开启交付，天猫/京东客服却称 U1 Pro 延期至 11 月 30 日",
-    "date": "2026-11-19",
+    "date": "2026-12-07",
     "heat": 99,
-    "reportCount": 8,
+    "reportCount": 9,
     "sources": [
       "同花顺·财闻",
       "每日经济新闻",
@@ -107,6 +123,7 @@
       "OFweek机器人网",
       "搜狐时间线",
       "腾讯新闻",
+      "36氪",
       "搜狐（AI蓝媒汇）"
     ],
     "companies": [
@@ -217,6 +234,21 @@
         "summary": "腾讯新闻产业分析文章指出：优必选上半年全尺寸具身智能人形机器人实售 921 台、收入 5.9 亿元，已成为公司最大收入来源，但同期整体仍亏损 3.39 亿元；针对市场热传的 U1 超仿生系列 13361 台全渠道订单，文章提醒需分开看——行业惯常把框架协议、意向、渠道预订与实际销量放进同一张 PPT 里，「请记住：财报只认真正交出去的那部分」。",
         "reason": "交付争议进入财务视角：订单口径与确认收入的差距被摆上台面。",
         "collectedAt": "2026-10-05"
+      },
+      {
+        "id": "2026-12-07-ubtech-u1-delivery-36kr-forecast",
+        "date": "2026-12-07",
+        "source": "36氪",
+        "sourceUrl": "https://m.36kr.com/p/4092917927395846",
+        "score": 64,
+        "eventId": "ubtech-u1-delivery",
+        "companies": [
+          "ubtech"
+        ],
+        "title": "36氪：优世界 U1 全渠道预售破 1.3 万台，管理层全年实际交付预期仅 1500-2000 台",
+        "summary": "36氪年终复盘《具身智能挤了一年泡沫，还剩什么？》披露优必选关键经营数据：2026 年上半年全尺寸人形机器人收入 5.9 亿元，同比增长 1445%；销量 921 台，同比增长 1946.7%，单台均价约 64.1 万元。被寄予厚望的家庭陪伴机器人 U1 全渠道预售订单突破 1.3 万台，但管理层给出的全年实际交付量只有 1500 至 2000 台，约为预售量的 11% 至 15%。报道同时指出宇树营收增长但买家主要是高校科研机构（科研教育占 73.6%），行业价格战已拉开（G1 8.5 万、R1 2.99 万、松延 Bumi 9998 元）。",
+        "reason": "U1 预售 1.3 万台与实际交付预期 1500-2000 台的落差首次以管理层口径量化，是判断超仿生消费级机器人真实交付能力的关键数据点。",
+        "collectedAt": "2026-12-10"
       },
       {
         "id": "2026-11-19-ubtech-u1-delivery-sohu",
@@ -3812,6 +3844,36 @@
     ]
   },
   {
+    "id": "digit-xialan-nanjing-tourism",
+    "title": "南京发布「人工智能+文旅」双清单，夏澜 R03 仿生机器人入选 12 家路演企业",
+    "date": "2026-12-09",
+    "heat": 64,
+    "reportCount": 1,
+    "sources": [
+      "南京市人民政府官网"
+    ],
+    "companies": [
+      "digit"
+    ],
+    "items": [
+      {
+        "id": "2026-12-09-digit-xialan-nanjing-tourism-njgov",
+        "date": "2026-12-09",
+        "source": "南京市人民政府官网",
+        "sourceUrl": "https://www.nanjing.gov.cn/njxx/202612/t20261209_6059818.html",
+        "score": 64,
+        "eventId": "digit-xialan-nanjing-tourism",
+        "companies": [
+          "digit"
+        ],
+        "title": "南京发布「人工智能+文旅」双清单，夏澜 R03 仿生机器人入选 12 家路演企业",
+        "summary": "南京市政府官网报道：南京亮出「人工智能+文旅」供需「双清单」，项目清单遴选 12 家企业，其中 7 家现场路演。华夏机器人（南京）有限公司的仿生机器人「夏澜 R03」以「虚实共生赋能文旅交互」入选，与沸腾精灵（玄武湖黄册库 AI 互动影游）、炫佳网络 Kino 视听大模型、达斯琪「全息+AI」、中恒智联 L4 级无人驾驶伴游车等项目同列。夏澜 R03 为数字华夏夏澜系列的文旅落地版本，面部超 40 个自由度、支持 30+ 复合表情，主打展厅讲解、营销客服与展示表演场景。",
+        "reason": "夏澜 R03 进入地方政府「人工智能+文旅」项目清单并现场路演，标志其从深圳大本营向长三角文旅市场扩张的实质落地。",
+        "collectedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "songyan-double11-2026",
     "title": "双 11 人形机器人首次有了独立榜单：松延动力小布米拿下京东销量销售额双第一，姜哲源要「补脑」",
     "date": "2026-11-17",
@@ -4044,6 +4106,36 @@
         "summary": "历史补录：Realbotix 11 月 4 日通过 Business Wire 官方稿宣布，10 月 26 日发布的旗舰人形机器人平台 Echo 更名为 Realbotix Series 1，目的是规避商标顾虑并将旗舰商用产品统一到公司品牌之下。公司强调更名仅限产品名，机器人本体、规格、定价（桌面版 11950 美元/全身版 59950 美元）、生产计划、角色选项与订购流程均不变；CEO Andrew Kiguel 称 Series 1 系列「不是远程操控机器，而是能独立思考、决策并实时互动的独立人格化设备」。",
         "reason": "Echo 是近期赛道核心新品，官方更名涉及产品族谱与检索口径变化，需记录以免旧名称线索断档。",
         "collectedAt": "2026-11-18"
+      }
+    ]
+  },
+  {
+    "id": "ameca-koid-hub-nyc",
+    "title": "Ameca 将于 12 月 14 日起亮相纽约 SoHo 人形机器人展厅 KOID HUB",
+    "date": "2026-12-10",
+    "heat": 54,
+    "reportCount": 1,
+    "sources": [
+      "KraneShares（官方通稿）"
+    ],
+    "companies": [
+      "engineered-arts"
+    ],
+    "items": [
+      {
+        "id": "2026-12-10-ameca-koid-hub-nyc-kraneshares",
+        "date": "2026-12-10",
+        "source": "KraneShares（官方通稿）",
+        "sourceUrl": "https://kraneshares.com/koid-hub-now-open-in-soho-nyc-where-humans-meet-robots/",
+        "score": 54,
+        "eventId": "ameca-koid-hub-nyc",
+        "companies": [
+          "engineered-arts"
+        ],
+        "title": "Ameca 将于 12 月 14 日起亮相纽约 SoHo 人形机器人展厅 KOID HUB",
+        "summary": "KraneShares（KOID 人形机器人 ETF 管理人）官方宣布：位于纽约 SoHo 区 73 Spring Street 的 KOID HUB 人形机器人互动展厅开业，展期至 2027 年 1 月 15 日。12 月 14 日起 Engineered Arts 将展出旗舰具身 AI 人形机器人 Ameca——61 个驱动自由度、50+ 逼真面部表情、支持 70 种语言对话，参观者可与 Ameca 现场互动。同展厂商还包括宇树（Unitree，由官方伙伴 RoboNow 供货）、Sharpa（触觉灵巧手）、Pudu、Booster Robotics、Seeed Studio 等。",
+        "reason": "Ameca 进入纽约面向公众的长期展厅，是 Engineered Arts 在北美 C 端曝光渠道的少见落地，且展厅由人形机器人主题 ETF 方运营，产业与资本联动信号明确。",
+        "collectedAt": "2026-12-10"
       }
     ]
   },
