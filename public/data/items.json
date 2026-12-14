@@ -1,5 +1,50 @@
 [
   {
+    "id": "2026-12-14-wemian-aheadform-36kr",
+    "date": "2026-12-14",
+    "source": "36氪（硬氪首发）",
+    "sourceUrl": "http://www.36kr.com/p/4111461511071235",
+    "score": 78,
+    "eventId": "wemian-emotion-model-aheadform",
+    "companies": [
+      "aheadform"
+    ],
+    "title": "硬氪首发：清华团队「微面科技」研发实时理解生理与情绪的基座模型，已与首形科技达成合作",
+    "summary": "硬氪 12 月 14 日首发报道，清华团队创立的「微面科技」正在研发可实时理解人类生理与情绪状态的基座模型。在机器人领域，微面科技已与仿生人脸机器人公司首形科技（AheadForm）达成合作，通过情绪识别模型为机器人提供对人的状态判断能力，帮助机器人根据用户的情绪变化调整交互反馈；双方合作已从业务订单层面进一步深化。该合作为首形科技侧重的「表情表达」补上了「情绪感知」一环。",
+    "reason": "36氪独家首发的情绪理解基座模型进展，追踪公司首形科技成为其机器人侧落地合作方，指向仿生交互「感知+表达」闭环。",
+    "collectedAt": "2026-12-14"
+  },
+  {
+    "id": "2026-12-11-ameca-kyocera-ces2027-bw",
+    "date": "2026-12-11",
+    "source": "Kyocera 官方新闻稿（Business Wire）",
+    "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/kyocera-exhibit-ces-2027-las-160000843.html",
+    "score": 75,
+    "eventId": "ameca-kyocera-ces2027",
+    "companies": [
+      "engineered-arts"
+    ],
+    "title": "京瓷官宣 CES 2027 展台：Engineered Arts 的 Ameca 将担任物理 AI 展区导览",
+    "summary": "京瓷（Kyocera）12 月 11 日通过 Business Wire 宣布，将于 2027 年 1 月 6-9 日参展 CES 2027（拉斯维加斯会展中心西馆 #6401 展位）。其物理 AI 展区将由 Engineered Arts 开发的人形机器人 Ameca 担任导览，向观众介绍面向人形机器人的立体相机、电子元件等产品与技术。京瓷还将在该展区首次展出面向边缘 AI 的可编程视觉传感器（快速感知周围运动）与 AI 立体深度相机（测量物体距离、支持机器人空间感知）。这是 Ameca 在博物馆、学区等部署之后又一次大型企业展台导览合作。",
+    "reason": "官方通稿确认的 Ameca 企业展台导览新合作，表情交互机器人商业化场景继续向大厂展会延伸。",
+    "collectedAt": "2026-12-14"
+  },
+  {
+    "id": "2026-12-11-noetix-barrot-visit-jimu",
+    "date": "2026-12-11",
+    "source": "极目新闻",
+    "sourceUrl": "https://m.sohu.com/a/1113597402_121284943?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "score": 70,
+    "eventId": "noetix-barrot-visit",
+    "companies": [
+      "noetix"
+    ],
+    "title": "法国外长巴罗到访松延动力：英语对话仿生机器人「小辰」，伸手触摸仿生皮肤",
+    "summary": "极目新闻报道，12 月 11 日法国欧洲和外交部长让-诺埃尔·巴罗与法国驻华大使白玉堂一行到访北京松延动力科技集团，参观以 E1、N2、「小布米」为代表的双足机器人线和以「小月」「小辰」为代表的仿生机器人线。巴罗用英语与「小辰」交谈并伸手触摸其皮肤感受仿生材质；「小辰」「小月」可呈现细微面部表情、视线跟随交流对象、口型与语音同步，目前应用于文旅、科研、康养场景。座谈中双方交流具身智能数据采集与模型研发，松延动力表示欢迎法国投资机构投资，并希望与法国合作伙伴携手进入法国市场。",
+    "reason": "中国仿生表情机器人产品线获法国外长级外宾近距离体验，仿生交互能力成为中法机器人产业合作对话的一部分。",
+    "collectedAt": "2026-12-14"
+  },
+  {
     "id": "2026-12-10-ameca-koid-hub-nyc-kraneshares",
     "date": "2026-12-10",
     "source": "KraneShares（官方通稿）",

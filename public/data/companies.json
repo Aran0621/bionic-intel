@@ -35,6 +35,15 @@
     "blurb": "哥大 Hod Lipson 实验室血统，专攻「先把一张脸做好」：200+ 微表情节点、0.5mm 精度硅胶皮肤、情绪基座模型 CharacterMind，累计 7 轮融资。",
     "timeline": [
       {
+        "id": "2026-12-14-wemian-aheadform-36kr",
+        "date": "2026-12-14",
+        "title": "硬氪首发：清华团队「微面科技」研发实时理解生理与情绪的基座模型，已与首形科技达成合作",
+        "source": "36氪（硬氪首发）",
+        "sourceUrl": "http://www.36kr.com/p/4111461511071235",
+        "score": 78,
+        "eventId": "wemian-emotion-model-aheadform"
+      },
+      {
         "id": "2026-11-06-aheadform-wic-2026-gmw",
         "date": "2026-11-06",
         "title": "历史补录：首形科技乌镇「互联网之光」展《凡人修仙传》韩立仿生机器人，探索 IP 授权与消费级商业化",
@@ -895,6 +904,15 @@
     "blurb": "清华系团队，N2 以 3.99 万低价+连续后空翻破圈，仿生命线「小诺」（32 面部自由度、铂金硅胶）曾登春晚；「小月」001 号京东首拍 11.08 万元。",
     "timeline": [
       {
+        "id": "2026-12-11-noetix-barrot-visit-jimu",
+        "date": "2026-12-11",
+        "title": "法国外长巴罗到访松延动力：英语对话仿生机器人「小辰」，伸手触摸仿生皮肤",
+        "source": "极目新闻",
+        "sourceUrl": "https://m.sohu.com/a/1113597402_121284943?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+        "score": 70,
+        "eventId": "noetix-barrot-visit"
+      },
+      {
         "id": "2026-11-27-noetix-xiaoyue-chtf-southcn",
         "date": "2026-11-27",
         "title": "松延动力仿生机器人「小月」亮相高交会，口形眼神多模态表达引关注",
@@ -1530,6 +1548,15 @@
     ],
     "blurb": "21 年表情机器人老兵：Ameca 以 25 个面部电机与 Tritium 云平台成为全球认知度最高的机器人面孔，部署 200+ 台于迪拜未来博物馆、Sphere 等，2024 年底完成 1000 万美元 A 轮。",
     "timeline": [
+      {
+        "id": "2026-12-11-ameca-kyocera-ces2027-bw",
+        "date": "2026-12-11",
+        "title": "京瓷官宣 CES 2027 展台：Engineered Arts 的 Ameca 将担任物理 AI 展区导览",
+        "source": "Kyocera 官方新闻稿（Business Wire）",
+        "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/kyocera-exhibit-ces-2027-las-160000843.html",
+        "score": 75,
+        "eventId": "ameca-kyocera-ces2027"
+      },
       {
         "id": "2026-12-10-ameca-koid-hub-nyc-kraneshares",
         "date": "2026-12-10",
