@@ -15,6 +15,81 @@
     "collectedAt": "2026-12-14"
   },
   {
+    "id": "2026-12-14-counterpoint-q3-humanoid-eai",
+    "date": "2026-12-14",
+    "source": "具身智能时代EAI（搜狐，引 Counterpoint）",
+    "sourceUrl": "https://m.sohu.com/a/1114695945_320333",
+    "score": 66,
+    "eventId": "counterpoint-q3-humanoid-shipment",
+    "companies": [
+      "ubtech"
+    ],
+    "title": "Counterpoint：2026 Q3 全球人形机器人出货超 1.6 万台，优必选凭仿生系列升至第三、出货指引上调至 5000 台",
+    "summary": "Counterpoint Research 最新报告显示：2026 年第三季度全球人形机器人出货量超 1.6 万台，前五厂商合计份额 85.0%。智元以 28.8% 居首，宇树 26.1% 第二；优必选是 Q3 排名变动最显著的厂商，以 19.8% 份额升至第三——新推出的仿生产品系列（优世界 U1）带动交付，主要面向接待、导览、展览展示和公众互动场景，与 Walker S 工业系列形成互补，管理层已将 2026 年出货量指引上调至 5000 台。加速进化、银河通用分列第四第五。报告同时指出：服务和导览场景贡献了三季度绝大部分出货增量。",
+    "reason": "第三方机构首次量化优必选仿生线的市场效果：U1 系列直接拉动其全球份额跃升与出货指引上调，是仿生赛道商业价值的关键佐证。",
+    "collectedAt": "2026-12-15"
+  },
+  {
+    "id": "2026-12-14-noetix-xhead1-fullbody-ifeng",
+    "date": "2026-12-14",
+    "source": "极目新闻（凤凰网）",
+    "sourceUrl": "https://news.ifeng.com/c/8yquhgkGFB0",
+    "score": 64,
+    "eventId": "noetix-xhead1-fullbody",
+    "companies": [
+      "noetix"
+    ],
+    "title": "松延动力发布 X-Head 1 全身版仿生机器人，同步推出 IP 形象「默渊」",
+    "summary": "极目新闻报道：12 月 14 日松延动力推出全新仿生机器人产品 X-Head 1 全身版，并发布基于该产品打造的 IP 形象「默渊」，这是公司首次为 X-Head 1 系列打造完整仿生身形。整机参考人体美学黄金比例，轻量化设计便于搬运运维，骨架支持手动调整四肢姿态、无需外部支架即可保持站立。功能上借助仿生交互大模型，实现语音、口型、面部表情、眼神及头部动作的协调。公司仿生机器人已在康养、文旅、科研等场景落地并实现量产交付，主要客户为科研教育机构及集成商。",
+    "reason": "松延动力从小型仿生人头（小月）走向全尺寸仿生整机，是其产品线的关键跃迁，「默渊」IP 也显示其向 IP 化定制商业模式的延伸。",
+    "collectedAt": "2026-12-15"
+  },
+  {
+    "id": "2026-12-14-digit-xialan-ruta-skymusic-nf",
+    "date": "2026-12-14",
+    "source": "南方+（搜狐）",
+    "sourceUrl": "https://www.sohu.com/a/1114709998_100116740",
+    "score": 62,
+    "eventId": "digit-xialan-ruta-skymusic",
+    "companies": [
+      "digit"
+    ],
+    "title": "数字华夏仿生机器人歌手夏澜 Ruta 登台「天空大秀」，全球首发两首 AI 原创曲目",
+    "summary": "南方+报道：12 月 12 日 TOPSKYLINE 湾区时尚力量天空大秀在深圳福田大中华顶层直升机坪举行，数字华夏旗下仿生机器人歌手「夏澜 Ruta」与独立音乐人 ECHOZ 同台合唱，原创曲目《MyAI Boyfriend300》《Shift On Startup Dreams》现场全球首发（由 ECHOZ 联合伯克利音乐学院创作）。夏澜 Ruta 依托多模态交互与情感计算能力完成舞台演唱与仿生表演表达，成为全场科技焦点。数字华夏表示将持续推动人形机器人与文娱创意产业深度联动。",
+    "reason": "仿生机器人从讲解接待走向舞台演唱 C 位，是数字华夏将夏澜产品线切入文娱场景的新动作。",
+    "collectedAt": "2026-12-15"
+  },
+  {
+    "id": "2026-12-14-noetix-xhead1-fullbody-jushen",
+    "date": "2026-12-14",
+    "source": "具身之家（松延动力官方稿）",
+    "sourceUrl": "https://www.jushenhome.com/news/2854",
+    "score": 60,
+    "eventId": "noetix-xhead1-fullbody",
+    "companies": [
+      "noetix"
+    ],
+    "title": "松延动力官方详解 X-Head 1 全身版：头颈部 30 主动自由度、单驱动板调度 36 个微型伺服电机",
+    "summary": "松延动力官方稿披露 X-Head 1 全身版技术细节：采用高紧凑型驱动架构将头围控制在 56 厘米内，头颈部共集成 30 个主动自由度；自研底层控制系统使单块驱动板最多统一调度 36 个微型伺服电机，动作数据每秒最高更新 100 帧。「默渊」搭载 Audio2Face、Audio2Gaze、Audio2HeadPose 模型，基于统一 Token 空间的多模态生成架构协调面部驱动、眼神交互与颈部动作三路解码器；具备记忆引擎、关系引擎与人格引擎，可实现长期主动陪伴。量产上采用硅胶脸皮、中间面壳、内部机械的三层快拆架构；「默渊」头部沿用 X-Head 1 机芯 90% 以上零件。公司面向开发者开放 SDK，兼容 Android/Ubuntu，支持 Python/C++。",
+    "reason": "官方稿首次披露 X-Head 1 全身版的驱动架构、自由度配置与快拆量产设计，信息密度远高于媒体通稿。",
+    "collectedAt": "2026-12-15"
+  },
+  {
+    "id": "2026-12-14-ameca-koid-hub-nyc-eaofficial",
+    "date": "2026-12-14",
+    "source": "Engineered Arts 官网（官方）",
+    "sourceUrl": "https://engineeredarts.com/es/events/koid-hub-2026",
+    "score": 58,
+    "eventId": "ameca-koid-hub-nyc",
+    "companies": [
+      "engineered-arts"
+    ],
+    "title": "Engineered Arts 官网挂出 KOID Hub 2026 活动页，Ameca 确认亮相纽约 SoHo",
+    "summary": "Engineered Arts 官网活动页正式上线「KOID Hub 2026」：邀请公众到纽约 SoHo 的 KOID Hub 近距离体验 Ameca——「纽约人形机器人首选目的地」。活动由 KraneShares 运营，展期持续至 2027 年 1 月 15 日。官方活动页确认此前 KraneShares 通稿中 Ameca 于 12 月 14 日起展出的安排。",
+    "reason": "官方渠道对 KOID Hub 展出计划的确认，Ameca 北美公众展厅聚簇获得一手信源。",
+    "collectedAt": "2026-12-15"
+  },
+  {
     "id": "2026-12-11-ameca-kyocera-ces2027-bw",
     "date": "2026-12-11",
     "source": "Kyocera 官方新闻稿（Business Wire）",
