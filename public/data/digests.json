@@ -1,8 +1,69 @@
 [
   {
-    "date": "2026-12-15",
-    "headline": "中国组织人事报：宁波前湾新区演犀科技仿生面部模块小批量试制，意向订单超 480 台",
+    "date": "2026-12-17",
+    "headline": "EEJournal 对话 Realbotix CEO：Series 1 全身版 39 自由度、桌面版 17 自由度，2027 下半年交付",
     "picks": [
+      {
+        "id": "2026-12-17-realbotix-series1-eejournal",
+        "date": "2026-12-17",
+        "source": "EEJournal",
+        "sourceUrl": "https://www.eejournal.com/article/which-one-is-the-robot/",
+        "score": 78,
+        "eventId": "realbotix-series1-rebrand",
+        "companies": [
+          "realbotix"
+        ],
+        "title": "EEJournal 对话 Realbotix CEO：Series 1 全身版 39 自由度、桌面版 17 自由度，2027 下半年交付",
+        "summary": "EEJournal 12 月 17 日刊出对 Realbotix CEO Andrew Kiguel 的深度访谈：Series 1 人形机器人 11 月发布，首批四个角色（两男两女）各提供全身版与桌面版，预计 2027 年下半年交付。全身版 39 个自由度（手臂与手指主要用于配合对话手势而非干活），刻意不做行走以规避复杂度、功耗、成本与安全难题，电池续航可达 10 小时或插电 24/7 运行；桌面版 17 个自由度。机器人对话与面部表情由 AI 实时生成，支持 100 多种语言；采用可拆卸面孔的模块化设计，专利 Vinci Vision 眼动技术与头部协同保持眼神接触，并能解读视觉情绪线索、判断对话对象是否在跟机器人说话。对话记忆本地存储，公司不访问。Kiguel 透露与爱立信合作的会议签到项目：桌面机器人扫码核验、打印胸牌并答疑。",
+        "reason": "海外电子行业媒体对 Realbotix Series 1 的一手 CEO 深访，参数与理念信息密度远超官方通稿，为 Series 1 聚簇补上技术全貌。",
+        "collectedAt": "2026-12-17"
+      }
+    ],
+    "eventCount": 1,
+    "itemCount": 1
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "机器人大讲堂：雷军蚂蚁抢位「谁能让机器人更懂人」，视觉/语言/生理三条路线盘点",
+    "picks": [
+      {
+        "id": "2026-12-16-emotion-understanding-leaderobot",
+        "date": "2026-12-16",
+        "source": "机器人大讲堂",
+        "sourceUrl": "https://www.leaderobot.com/news/11501",
+        "score": 82,
+        "eventId": "robot-emotion-understanding-landscape",
+        "companies": [
+          "aheadform"
+        ],
+        "title": "机器人大讲堂：雷军蚂蚁抢位「谁能让机器人更懂人」，视觉/语言/生理三条路线盘点",
+        "summary": "机器人大讲堂 12 月 16 日深度稿梳理「让机器人更懂人」的三条技术路线：视觉派理解人的行为；语言派读懂内心（心言集团依托测测 App 近 6000 万用户发布心理世界模型并推出 65 厘米陪伴机器人「巴布」，镜象科技以千万级 CBT/ACT 语料训练 M1 情感心理大模型）；生理反馈派从面部表情与体征识别状态（微面科技 FacePhys VLM 提取 120 余项生理指标、12 月完成超亿元天使轮，首形科技以 CharacterMind 情绪基座模型自监督迭代表情能力，灵颜科技仿生灵巧面部、华拟智能仿生人头同属此路径）。资本侧，蚂蚁集团同时出现在星曜同谐、微面科技、首形科技股东名单，顺为资本同时参投星曜同谐与首形科技；赛道尚无公认主导路线。",
+        "reason": "白名单媒体对情绪理解赛道三线技术路线与资本布局的系统性盘点，首形科技、灵颜科技均在其中，格局判断稀缺。",
+        "collectedAt": "2026-12-17"
+      }
+    ],
+    "eventCount": 1,
+    "itemCount": 1
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "微面科技完成超亿元天使轮融资：蚂蚁集团与英诺天使领投，情绪识别模型已与首形科技合作",
+    "picks": [
+      {
+        "id": "2026-12-15-wemian-angel-gasgoo",
+        "date": "2026-12-15",
+        "source": "盖世汽车",
+        "sourceUrl": "https://m.gasgoo.com/news/70481071.html",
+        "score": 76,
+        "eventId": "wemian-angel-funding",
+        "companies": [
+          "aheadform"
+        ],
+        "title": "微面科技完成超亿元天使轮融资：蚂蚁集团与英诺天使领投，情绪识别模型已与首形科技合作",
+        "summary": "盖世汽车 Seeds 报道，微面科技 12 月完成超亿元天使轮融资，由蚂蚁集团与英诺天使基金联合领投。公司自研面部基座模型 FacePhys VLM 可从普通摄像头视频中实时提取超 120 项指标，覆盖心率变异性、面部动作单元、眼动、情绪维度与语音特征；据 CNAS 测试报告，心率平均误差 1.10bpm、呼吸率 1.70bpm、血氧 0.95%、血压平均误差 7.34/4.93mmHg。本轮投资方之一首形科技专注微表情仿真人脸研发，双方已在机器人领域合作：微面的情绪识别模型帮助机器人判断人的状态并调整交互方式。公司正与协和、安贞、华信医院推进临床验证，并申请二类医疗器械注册。",
+        "reason": "情绪感知层公司获蚂蚁系超亿元加注，且与追踪公司首形科技形成「感知+表达」互补合作，仿生交互产业链关键一环。",
+        "collectedAt": "2026-12-17"
+      },
       {
         "id": "2026-12-15-yanxi-x2-trial-production-zzrsb",
         "date": "2026-12-15",
@@ -19,8 +80,8 @@
         "collectedAt": "2026-12-16"
       }
     ],
-    "eventCount": 1,
-    "itemCount": 1
+    "eventCount": 2,
+    "itemCount": 2
   },
   {
     "date": "2026-12-14",

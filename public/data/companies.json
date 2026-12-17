@@ -35,6 +35,24 @@
     "blurb": "哥大 Hod Lipson 实验室血统，专攻「先把一张脸做好」：200+ 微表情节点、0.5mm 精度硅胶皮肤、情绪基座模型 CharacterMind，累计 7 轮融资。",
     "timeline": [
       {
+        "id": "2026-12-16-emotion-understanding-leaderobot",
+        "date": "2026-12-16",
+        "title": "机器人大讲堂：雷军蚂蚁抢位「谁能让机器人更懂人」，视觉/语言/生理三条路线盘点",
+        "source": "机器人大讲堂",
+        "sourceUrl": "https://www.leaderobot.com/news/11501",
+        "score": 82,
+        "eventId": "robot-emotion-understanding-landscape"
+      },
+      {
+        "id": "2026-12-15-wemian-angel-gasgoo",
+        "date": "2026-12-15",
+        "title": "微面科技完成超亿元天使轮融资：蚂蚁集团与英诺天使领投，情绪识别模型已与首形科技合作",
+        "source": "盖世汽车",
+        "sourceUrl": "https://m.gasgoo.com/news/70481071.html",
+        "score": 76,
+        "eventId": "wemian-angel-funding"
+      },
+      {
         "id": "2026-12-14-wemian-aheadform-36kr",
         "date": "2026-12-14",
         "title": "硬氪首发：清华团队「微面科技」研发实时理解生理与情绪的基座模型，已与首形科技达成合作",
@@ -1418,6 +1436,15 @@
     ],
     "blurb": "上市公司（TSX-V: XBOT），模块化换脸+可插自家 LLM 的开放路线；客户含爱立信 6G 演示、美国学区，CES 2026 完成两台机器人两小时无脚本对话。",
     "timeline": [
+      {
+        "id": "2026-12-17-realbotix-series1-eejournal",
+        "date": "2026-12-17",
+        "title": "EEJournal 对话 Realbotix CEO：Series 1 全身版 39 自由度、桌面版 17 自由度，2027 下半年交付",
+        "source": "EEJournal",
+        "sourceUrl": "https://www.eejournal.com/article/which-one-is-the-robot/",
+        "score": 78,
+        "eventId": "realbotix-series1-rebrand"
+      },
       {
         "id": "2026-11-25-realbotix-hospitality-pilot-gnw",
         "date": "2026-11-25",
