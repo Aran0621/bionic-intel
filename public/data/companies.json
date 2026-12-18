@@ -258,6 +258,15 @@
     "blurb": "港股「人形机器人第一股」（9880.HK），2026 年 6 月以消费级品牌「优世界」切入情感陪伴：U1 系列 88 自由度、医用级硅胶皮肤、Resonance-LM 情感大模型，订单破 1.3 万台。",
     "timeline": [
       {
+        "id": "2026-12-17-ubtech-2026-review-163",
+        "date": "2026-12-17",
+        "title": "优必选 2026 年度盘点：U1 预订超 1.3 万台，Q3 出货份额升至 19.8%，交付与传统业务承压",
+        "source": "未来科技界（网易号）",
+        "sourceUrl": "https://www.163.com/dy/article/LECSDLI005568W0A.html",
+        "score": 74,
+        "eventId": "ubtech-2026-annual-review"
+      },
+      {
         "id": "2026-12-14-counterpoint-q3-humanoid-eai",
         "date": "2026-12-14",
         "title": "Counterpoint：2026 Q3 全球人形机器人出货超 1.6 万台，优必选凭仿生系列升至第三、出货指引上调至 5000 台",
@@ -2030,6 +2039,114 @@
         "sourceUrl": "https://www.guandian.cn/m/show/631186",
         "score": 72,
         "eventId": "guangzhui-xiaowei-launch"
+      }
+    ]
+  },
+  {
+    "id": "weita",
+    "name": "维塔智能",
+    "nameEn": "Vita Robotics",
+    "region": "中国 · 广东东莞",
+    "founded": "2026-04",
+    "tier": "扩展关注",
+    "focus": "高拟真仿生服务机器人 / 全身柔性触觉皮肤",
+    "products": [
+      "维塔仿生人形机器人（正式型号未披露）",
+      "机器人皮肤"
+    ],
+    "website": "https://vitarobotics.net/",
+    "channels": [
+      {
+        "label": "官网",
+        "url": "https://vitarobotics.net/"
+      },
+      {
+        "label": "AGIC 展商页",
+        "url": "https://www.agicexpo.com/ExhibitorView-7301"
+      }
+    ],
+    "keywords": [
+      "维塔智能",
+      "维塔",
+      "Vita Robotics",
+      "Vita robotics",
+      "东莞市维塔智能机器人有限公司"
+    ],
+    "blurb": "东莞市维塔智能机器人有限公司成立于 2026 年 4 月，聚焦高拟真仿生服务机器人与机器人皮肤。产品采用 46 轴运动架构（身体 23 轴+头部 23 轴）、全身柔性触觉皮肤、半导体恒温肤感与养成式 AI 大模型，价格带 3 万-20 万元，面向商业服务、文旅、数字直播、高端接待及 IP 运营。",
+    "timeline": [
+      {
+        "id": "2026-10-03-weita-test-video-gamersky",
+        "date": "2026-10-03",
+        "title": "游民星空：维塔智能仿生人形机器人测试视频海外走红，高自由度运动+全身柔性触觉皮肤",
+        "source": "游民星空",
+        "sourceUrl": "https://www.gamersky.com/news/202610/2221156.shtml",
+        "score": 70,
+        "eventId": "weita-test-video"
+      },
+      {
+        "id": "2026-07-07-agic-weita",
+        "date": "2026-07-07",
+        "title": "维塔仿生人形机器人将亮相 AGIC 2026：46 轴自由度+全身柔性触觉皮肤",
+        "source": "深圳国际机器人展官网",
+        "sourceUrl": "https://szrie.com/SZ/NewsView-315677FA0BA2F789",
+        "score": 71,
+        "eventId": "agic-2026"
+      }
+    ]
+  },
+  {
+    "id": "hokmind",
+    "name": "泓柯智行",
+    "nameEn": "HokMind",
+    "region": "中国 · 北京",
+    "founded": "2026",
+    "tier": "扩展关注",
+    "focus": "高拟真仿生机器人 / 全身级与桌面级自然交互",
+    "products": [
+      "Primal M1（全身级仿生机器人）",
+      "Primal F1（桌面级仿生智能交互机器人）"
+    ],
+    "website": "https://www.hokmind.cn/",
+    "channels": [
+      {
+        "label": "官网",
+        "url": "https://www.hokmind.cn/zh/"
+      },
+      {
+        "label": "公司介绍",
+        "url": "https://www.hokmind.cn/zh/about/"
+      },
+      {
+        "label": "WRC 2026 官方记录",
+        "url": "https://www.hokmind.cn/zh/newsroom/wrc-2026/"
+      }
+    ],
+    "keywords": [
+      "泓柯智行",
+      "HokMind",
+      "HOKMIND",
+      "Primal M1",
+      "Primal F1"
+    ],
+    "blurb": "泓柯智行（北京）科技有限公司成立于 2026 年，团队由中科院、北影、北服及电影实体特效成员联合组建。Primal M1 为全身级仿生机器人，Primal F1 为桌面级仿生智能交互机器人；自研仿生驱动结构、智能表情控制系统与仿生材料，面向高端演艺、品牌展示、文商旅和 IP 定制。",
+    "timeline": [
+      {
+        "id": "2026-10-21-hokmind-esg-sina",
+        "date": "2026-10-21",
+        "title": "历史补录：HOKMIND 泓柯智行携两款高写实仿生机器人亮相 ESG 绿色产业博览会",
+        "source": "新浪财经",
+        "sourceUrl": "https://finance.sina.com.cn/tech/it/2026-10-21/doc-inivysyq4896732.shtml",
+        "score": 76,
+        "eventId": "hokmind-esg-2026"
+      },
+      {
+        "id": "2026-08-19-hokmind-wrc-primal-official",
+        "date": "2026-08-19",
+        "title": "历史补录：泓柯智行 Primal M1/F1 在 WRC 2026 首次公开动态亮相，覆盖全身级与桌面级",
+        "source": "世界机器人大会官网（官方）",
+        "sourceUrl": "https://www.worldrobotconference.com/expo/event/246.html",
+        "score": 88,
+        "eventId": "hokmind-wrc-2026"
       }
     ]
   }

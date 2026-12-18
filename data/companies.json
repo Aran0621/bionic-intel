@@ -454,5 +454,73 @@
    "TENG"
   ],
   "blurb": "中科院/北大青年团队创立的怀柔企业，主打「触觉+情感交互」差异化：小唯面部 37 自由度（线驱为主电驱为辅）、半身 84 自由度，硅胶电子皮肤采用王中林院士团队 TENG 技术实现自供电触觉感知——轻触脸颊即可识别部位并反馈神态，为国内 TENG 在高仿生人脸机器人上的首次应用。半身版预售 6.98 万元起、全身版 9.98 万元起。创始人刘子康，首席工程师刘展硕。"
+ },
+ {
+  "id": "weita",
+  "name": "维塔智能",
+  "nameEn": "Vita Robotics",
+  "region": "中国 · 广东东莞",
+  "founded": "2026-04",
+  "tier": "扩展关注",
+  "focus": "高拟真仿生服务机器人 / 全身柔性触觉皮肤",
+  "products": [
+   "维塔仿生人形机器人（正式型号未披露）",
+   "机器人皮肤"
+  ],
+  "website": "https://vitarobotics.net/",
+  "channels": [
+   {
+    "label": "官网",
+    "url": "https://vitarobotics.net/"
+   },
+   {
+    "label": "AGIC 展商页",
+    "url": "https://www.agicexpo.com/ExhibitorView-7301"
+   }
+  ],
+  "keywords": [
+   "维塔智能",
+   "维塔",
+   "Vita Robotics",
+   "Vita robotics",
+   "东莞市维塔智能机器人有限公司"
+  ],
+  "blurb": "东莞市维塔智能机器人有限公司成立于 2026 年 4 月，聚焦高拟真仿生服务机器人与机器人皮肤。产品采用 46 轴运动架构（身体 23 轴+头部 23 轴）、全身柔性触觉皮肤、半导体恒温肤感与养成式 AI 大模型，价格带 3 万-20 万元，面向商业服务、文旅、数字直播、高端接待及 IP 运营。"
+ },
+ {
+  "id": "hokmind",
+  "name": "泓柯智行",
+  "nameEn": "HokMind",
+  "region": "中国 · 北京",
+  "founded": "2026",
+  "tier": "扩展关注",
+  "focus": "高拟真仿生机器人 / 全身级与桌面级自然交互",
+  "products": [
+   "Primal M1（全身级仿生机器人）",
+   "Primal F1（桌面级仿生智能交互机器人）"
+  ],
+  "website": "https://www.hokmind.cn/",
+  "channels": [
+   {
+    "label": "官网",
+    "url": "https://www.hokmind.cn/zh/"
+   },
+   {
+    "label": "公司介绍",
+    "url": "https://www.hokmind.cn/zh/about/"
+   },
+   {
+    "label": "WRC 2026 官方记录",
+    "url": "https://www.hokmind.cn/zh/newsroom/wrc-2026/"
+   }
+  ],
+  "keywords": [
+   "泓柯智行",
+   "HokMind",
+   "HOKMIND",
+   "Primal M1",
+   "Primal F1"
+  ],
+  "blurb": "泓柯智行（北京）科技有限公司成立于 2026 年，团队由中科院、北影、北服及电影实体特效成员联合组建。Primal M1 为全身级仿生机器人，Primal F1 为桌面级仿生智能交互机器人；自研仿生驱动结构、智能表情控制系统与仿生材料，面向高端演艺、品牌展示、文商旅和 IP 定制。"
  }
 ]
