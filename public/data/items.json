@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-21-ai-companion-business-huxiu",
+    "date": "2026-12-21",
+    "source": "虎嗅",
+    "sourceUrl": "https://www.huxiu.com/article/4915406.html",
+    "score": 78,
+    "eventId": "ai-companion-robot-landscape",
+    "companies": [
+      "ubtech",
+      "wmdoll"
+    ],
+    "title": "虎嗅：亲密关系正在成为一门 AI 生意——U1 唇形延迟与 AI 娃娃交互瓶颈",
+    "summary": "虎嗅深度分析文章指出，优必选 U1 仿生机器人伴侣在发布现场实测中存在 1-3 秒对话延迟，张嘴唇形与语速不贴合，眨眼动作生硬；文章同时梳理了 AI 娃娃行业现状，指出当前 AI 娃娃仍处于早期阶段，交互体验与真实情感连接之间存在明显差距，但「亲密关系」正在被技术公司重新定义为一门可规模化的生意。",
+    "reason": "权威商业媒体对仿生伴侣机器人赛道交互瓶颈的独立实测与行业观察，覆盖优必选 U1 与 AI 娃娃两条产品线，为竞品分析提供关键用户体验证据。",
+    "collectedAt": "2026-12-22"
+  },
+  {
+    "id": "2026-12-20-noetix-xhead1-fullbody-qq",
+    "date": "2026-12-20",
+    "source": "腾讯新闻",
+    "sourceUrl": "https://news.qq.com/rain/a/20261220A0DZWL00",
+    "score": 72,
+    "eventId": "noetix-xhead1-fullbody",
+    "companies": [
+      "noetix"
+    ],
+    "title": "腾讯一周未来商业：松延动力 X-Head 1 全身版为交互验证载体，价值取决于订单转化",
+    "summary": "腾讯新闻「一周未来商业」栏目将松延动力 X-Head 1 全身版列为当周创新创投 NO.1，点评认为该产品短期是场景与技术能力的验证载体，后续价值取决于能否把细腻交互能力转化为稳定可复制的订单，并依靠量产和供应链优化压缩成本；仿生机器人赛道竞争最终仍回归场景需求、交付能力与盈利闭环。",
+    "reason": "同一 X-Head 1 全身版事件的新报道方，主流财经栏目从商业化角度给出冷静评估，补充了技术参数之外的产业化视角。",
+    "collectedAt": "2026-12-22"
+  },
+  {
     "id": "2026-12-17-realbotix-series1-eejournal",
     "date": "2026-12-17",
     "source": "EEJournal",

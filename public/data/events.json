@@ -1534,6 +1534,68 @@
     ]
   },
   {
+    "id": "noetix-xhead1-fullbody",
+    "title": "腾讯一周未来商业：松延动力 X-Head 1 全身版为交互验证载体，价值取决于订单转化",
+    "date": "2026-12-20",
+    "heat": 86,
+    "reportCount": 3,
+    "sources": [
+      "腾讯新闻",
+      "极目新闻（凤凰网）",
+      "具身之家（松延动力官方稿）"
+    ],
+    "companies": [
+      "noetix"
+    ],
+    "items": [
+      {
+        "id": "2026-12-20-noetix-xhead1-fullbody-qq",
+        "date": "2026-12-20",
+        "source": "腾讯新闻",
+        "sourceUrl": "https://news.qq.com/rain/a/20261220A0DZWL00",
+        "score": 72,
+        "eventId": "noetix-xhead1-fullbody",
+        "companies": [
+          "noetix"
+        ],
+        "title": "腾讯一周未来商业：松延动力 X-Head 1 全身版为交互验证载体，价值取决于订单转化",
+        "summary": "腾讯新闻「一周未来商业」栏目将松延动力 X-Head 1 全身版列为当周创新创投 NO.1，点评认为该产品短期是场景与技术能力的验证载体，后续价值取决于能否把细腻交互能力转化为稳定可复制的订单，并依靠量产和供应链优化压缩成本；仿生机器人赛道竞争最终仍回归场景需求、交付能力与盈利闭环。",
+        "reason": "同一 X-Head 1 全身版事件的新报道方，主流财经栏目从商业化角度给出冷静评估，补充了技术参数之外的产业化视角。",
+        "collectedAt": "2026-12-22"
+      },
+      {
+        "id": "2026-12-14-noetix-xhead1-fullbody-ifeng",
+        "date": "2026-12-14",
+        "source": "极目新闻（凤凰网）",
+        "sourceUrl": "https://news.ifeng.com/c/8yquhgkGFB0",
+        "score": 64,
+        "eventId": "noetix-xhead1-fullbody",
+        "companies": [
+          "noetix"
+        ],
+        "title": "松延动力发布 X-Head 1 全身版仿生机器人，同步推出 IP 形象「默渊」",
+        "summary": "极目新闻报道：12 月 14 日松延动力推出全新仿生机器人产品 X-Head 1 全身版，并发布基于该产品打造的 IP 形象「默渊」，这是公司首次为 X-Head 1 系列打造完整仿生身形。整机参考人体美学黄金比例，轻量化设计便于搬运运维，骨架支持手动调整四肢姿态、无需外部支架即可保持站立。功能上借助仿生交互大模型，实现语音、口型、面部表情、眼神及头部动作的协调。公司仿生机器人已在康养、文旅、科研等场景落地并实现量产交付，主要客户为科研教育机构及集成商。",
+        "reason": "松延动力从小型仿生人头（小月）走向全尺寸仿生整机，是其产品线的关键跃迁，「默渊」IP 也显示其向 IP 化定制商业模式的延伸。",
+        "collectedAt": "2026-12-15"
+      },
+      {
+        "id": "2026-12-14-noetix-xhead1-fullbody-jushen",
+        "date": "2026-12-14",
+        "source": "具身之家（松延动力官方稿）",
+        "sourceUrl": "https://www.jushenhome.com/news/2854",
+        "score": 60,
+        "eventId": "noetix-xhead1-fullbody",
+        "companies": [
+          "noetix"
+        ],
+        "title": "松延动力官方详解 X-Head 1 全身版：头颈部 30 主动自由度、单驱动板调度 36 个微型伺服电机",
+        "summary": "松延动力官方稿披露 X-Head 1 全身版技术细节：采用高紧凑型驱动架构将头围控制在 56 厘米内，头颈部共集成 30 个主动自由度；自研底层控制系统使单块驱动板最多统一调度 36 个微型伺服电机，动作数据每秒最高更新 100 帧。「默渊」搭载 Audio2Face、Audio2Gaze、Audio2HeadPose 模型，基于统一 Token 空间的多模态生成架构协调面部驱动、眼神交互与颈部动作三路解码器；具备记忆引擎、关系引擎与人格引擎，可实现长期主动陪伴。量产上采用硅胶脸皮、中间面壳、内部机械的三层快拆架构；「默渊」头部沿用 X-Head 1 机芯 90% 以上零件。公司面向开发者开放 SDK，兼容 Android/Ubuntu，支持 Python/C++。",
+        "reason": "官方稿首次披露 X-Head 1 全身版的驱动架构、自由度配置与快拆量产设计，信息密度远高于媒体通稿。",
+        "collectedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "lingyan-lyra-s1",
     "title": "机器人大讲堂深度拆解灵汐 Lyra S1：自生成「杏仁体」表情模型与主动式交互物理AI",
     "date": "2026-12-01",
@@ -2624,6 +2686,38 @@
         "summary": "Realbotix 与一家知名流媒体平台签约，旗下机器人将作为机器人角色出演一部艾美奖获奖热门剧集 upcoming 剧集。公司称娱乐行业是超逼真仿生人形机器人早期落地路径之一，更大市场在教育、医疗、酒店与客户互动。",
         "reason": "仿生机器人首次以「演员」身份进入主流影视，文化破圈信号。",
         "collectedAt": "2026-09-29"
+      }
+    ]
+  },
+  {
+    "id": "ai-companion-robot-landscape",
+    "title": "虎嗅：亲密关系正在成为一门 AI 生意——U1 唇形延迟与 AI 娃娃交互瓶颈",
+    "date": "2026-12-21",
+    "heat": 78,
+    "reportCount": 1,
+    "sources": [
+      "虎嗅"
+    ],
+    "companies": [
+      "ubtech",
+      "wmdoll"
+    ],
+    "items": [
+      {
+        "id": "2026-12-21-ai-companion-business-huxiu",
+        "date": "2026-12-21",
+        "source": "虎嗅",
+        "sourceUrl": "https://www.huxiu.com/article/4915406.html",
+        "score": 78,
+        "eventId": "ai-companion-robot-landscape",
+        "companies": [
+          "ubtech",
+          "wmdoll"
+        ],
+        "title": "虎嗅：亲密关系正在成为一门 AI 生意——U1 唇形延迟与 AI 娃娃交互瓶颈",
+        "summary": "虎嗅深度分析文章指出，优必选 U1 仿生机器人伴侣在发布现场实测中存在 1-3 秒对话延迟，张嘴唇形与语速不贴合，眨眼动作生硬；文章同时梳理了 AI 娃娃行业现状，指出当前 AI 娃娃仍处于早期阶段，交互体验与真实情感连接之间存在明显差距，但「亲密关系」正在被技术公司重新定义为一门可规模化的生意。",
+        "reason": "权威商业媒体对仿生伴侣机器人赛道交互瓶颈的独立实测与行业观察，覆盖优必选 U1 与 AI 娃娃两条产品线，为竞品分析提供关键用户体验证据。",
+        "collectedAt": "2026-12-22"
       }
     ]
   },
@@ -3828,52 +3922,6 @@
         "summary": "Robonova 官网展示其具身 AI 伴侣机器人产品线：EVA.I 之外还有 Stella、Ember Vale、Flint Calder 等角色（多数标注 COMING SOON），站点支持美元计价，定位全球市场。",
         "reason": "官方产品矩阵页，观察其从单品爆款走向多角色产品线的窗口。",
         "collectedAt": "2026-09-29"
-      }
-    ]
-  },
-  {
-    "id": "noetix-xhead1-fullbody",
-    "title": "松延动力发布 X-Head 1 全身版仿生机器人，同步推出 IP 形象「默渊」",
-    "date": "2026-12-14",
-    "heat": 71,
-    "reportCount": 2,
-    "sources": [
-      "极目新闻（凤凰网）",
-      "具身之家（松延动力官方稿）"
-    ],
-    "companies": [
-      "noetix"
-    ],
-    "items": [
-      {
-        "id": "2026-12-14-noetix-xhead1-fullbody-ifeng",
-        "date": "2026-12-14",
-        "source": "极目新闻（凤凰网）",
-        "sourceUrl": "https://news.ifeng.com/c/8yquhgkGFB0",
-        "score": 64,
-        "eventId": "noetix-xhead1-fullbody",
-        "companies": [
-          "noetix"
-        ],
-        "title": "松延动力发布 X-Head 1 全身版仿生机器人，同步推出 IP 形象「默渊」",
-        "summary": "极目新闻报道：12 月 14 日松延动力推出全新仿生机器人产品 X-Head 1 全身版，并发布基于该产品打造的 IP 形象「默渊」，这是公司首次为 X-Head 1 系列打造完整仿生身形。整机参考人体美学黄金比例，轻量化设计便于搬运运维，骨架支持手动调整四肢姿态、无需外部支架即可保持站立。功能上借助仿生交互大模型，实现语音、口型、面部表情、眼神及头部动作的协调。公司仿生机器人已在康养、文旅、科研等场景落地并实现量产交付，主要客户为科研教育机构及集成商。",
-        "reason": "松延动力从小型仿生人头（小月）走向全尺寸仿生整机，是其产品线的关键跃迁，「默渊」IP 也显示其向 IP 化定制商业模式的延伸。",
-        "collectedAt": "2026-12-15"
-      },
-      {
-        "id": "2026-12-14-noetix-xhead1-fullbody-jushen",
-        "date": "2026-12-14",
-        "source": "具身之家（松延动力官方稿）",
-        "sourceUrl": "https://www.jushenhome.com/news/2854",
-        "score": 60,
-        "eventId": "noetix-xhead1-fullbody",
-        "companies": [
-          "noetix"
-        ],
-        "title": "松延动力官方详解 X-Head 1 全身版：头颈部 30 主动自由度、单驱动板调度 36 个微型伺服电机",
-        "summary": "松延动力官方稿披露 X-Head 1 全身版技术细节：采用高紧凑型驱动架构将头围控制在 56 厘米内，头颈部共集成 30 个主动自由度；自研底层控制系统使单块驱动板最多统一调度 36 个微型伺服电机，动作数据每秒最高更新 100 帧。「默渊」搭载 Audio2Face、Audio2Gaze、Audio2HeadPose 模型，基于统一 Token 空间的多模态生成架构协调面部驱动、眼神交互与颈部动作三路解码器；具备记忆引擎、关系引擎与人格引擎，可实现长期主动陪伴。量产上采用硅胶脸皮、中间面壳、内部机械的三层快拆架构；「默渊」头部沿用 X-Head 1 机芯 90% 以上零件。公司面向开发者开放 SDK，兼容 Android/Ubuntu，支持 Python/C++。",
-        "reason": "官方稿首次披露 X-Head 1 全身版的驱动架构、自由度配置与快拆量产设计，信息密度远高于媒体通稿。",
-        "collectedAt": "2026-12-15"
       }
     ]
   },
