@@ -3742,6 +3742,38 @@
     ]
   },
   {
+    "id": "zhiyuan-bionic-investment",
+    "title": "智元资本局：一年投资 15 家创企，数字华夏、首形科技两大仿生本体在列",
+    "date": "2026-12-22",
+    "heat": 72,
+    "reportCount": 1,
+    "sources": [
+      "新浪财经"
+    ],
+    "companies": [
+      "digit",
+      "aheadform"
+    ],
+    "items": [
+      {
+        "id": "2026-12-22-zhiyuan-bionic-investment-xincai",
+        "date": "2026-12-22",
+        "source": "新浪财经",
+        "sourceUrl": "https://www.xincai.com/article/nfvzmwp1827124",
+        "score": 72,
+        "eventId": "zhiyuan-bionic-investment",
+        "companies": [
+          "digit",
+          "aheadform"
+        ],
+        "title": "智元资本局：一年投资 15 家创企，数字华夏、首形科技两大仿生本体在列",
+        "summary": "新浪财经梳理智元机器人一年投资版图：机器人本体层面，智元投资了数字华夏、首形科技这类聚焦情感交互与高仿生技术的公司。报道确认数字华夏与智元联合开发仿生机器人夏澜——颈部以上部分由数字华夏自研，颈部以下肢体由双方联合开发；首形科技专注超高仿生情感交互机器人，自研 CharacterMind 情绪基座系统，可为机器人、数字人及各类具象化 AI 角色注入情绪感知与表达能力。智元在机器人本体及大模型相关领域公开投资企业共 7 家。",
+        "reason": "头部人形机器人厂商对仿生本体赛道的资本绑定明细，确认夏澜的联合开发分工与首形 CharacterMind 定位，是理解仿生赛道产业联盟格局的关键信息。",
+        "collectedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "skinvers-chtf-2026",
     "title": "灵肌宇宙 SKINVERS 高交会首秀：曜K01/昭V01 双本体与六张仿生面孔，获多国采购意向",
     "date": "2026-12-02",
