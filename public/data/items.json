@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-12-25-ubtech-molly-tea-flagship-sse",
+    "date": "2026-12-25",
+    "source": "上证报中国证券网（搜狐）",
+    "sourceUrl": "https://m.sohu.com/a/1119621092_120988576",
+    "score": 72,
+    "eventId": "ubtech-molly-tea-flagship",
+    "companies": [
+      "ubtech"
+    ],
+    "title": "上证报：优必选机器人茶饮旗舰店细节——U1 Pro 搭载情感大模型与顾客互动，悟空机器人提供趣味问答",
+    "summary": "上证报中国证券网 12 月 25 日报道优必选茉莉奶白具身智能机器人茶饮旗舰店分工细节：Walker C1 负责迎宾接待、空间导览及活动主持；超仿生人形机器人 U1 Pro 搭载情感大模型与顾客开展互动；Cruzr 1S 负责入口迎宾、客流疏导与环境播报；桌面级人形机器人悟空提供趣味问答与表演互动；制茶由优海创新 3 台机械臂完成，配套数字化管理平台实现生产数据全链路可追溯。张钜表示相关经验可向餐饮、零售、酒店、便利店等线下业态复用。",
+    "reason": "同一茶饮旗舰店事件的新报道方，补充了 U1 Pro 搭载情感大模型的店内角色与多机协同分工，验证超仿生线的场景编排能力。",
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "2026-12-24-ubtech-molly-tea-flagship-fund",
+    "date": "2026-12-24",
+    "source": "中国基金报（东方财富）",
+    "sourceUrl": "https://wap.eastmoney.com/a/202612243963676180.html",
+    "score": 78,
+    "eventId": "ubtech-molly-tea-flagship",
+    "companies": [
+      "ubtech"
+    ],
+    "title": "优必选联合茉莉奶白打造全球首家机器人茶饮旗舰店：U1 Pro 负责情感交互，12 月 28 日开业",
+    "summary": "中国基金报 12 月 24 日报道：优必选与新茶饮品牌茉莉奶白联合打造的全球首家茉莉奶白具身智能机器人茶饮旗舰店将于 12 月 28 日在深圳优必选机器人大厦开业。门店采用优必选及商业生态公司优海创新的一站式方案：Walker C1 负责迎宾导览，超仿生人形机器人 U1 Pro 负责与消费者的情感交互，3 台机械臂承接制茶工序。CFO 张钜强调这是「纯商业化门店」而非展示空间，将按正常商业门店运营并提供外卖；他看好机器人海外茶饮门店应用，并预计 2027 年工业场景部分岗位实现规模化收入。",
+    "reason": "U1 Pro 超仿生线首次进入真实商业服务门店并承担情感交互职能，是从发布会订单走向常态化商业运营的关键落地样本，商业模式探索价值高。",
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "2026-12-24-ai-companion-supply-chain-163",
+    "date": "2026-12-24",
+    "source": "网易（侦察鸡）",
+    "sourceUrl": "https://www.163.com/dy/article/LEUCGKG10515L7KT.html",
+    "score": 72,
+    "eventId": "ai-companion-robot-landscape",
+    "companies": [
+      "realbotix"
+    ],
+    "title": "网易深度：AI 伴侣机器人 2027 年集中落地，Realbotix Echo 全身版 39 自由度，中国供应链卡位材料与驱动",
+    "summary": "网易专栏文章梳理 AI 伴侣机器人竞争格局：RealDoll 推出 Tanya AI（头部 10 自由度、眉眼口可动），计划第一季度推出首批 20 台；加拿大 Realbotix 的 Echo 系列全身版具备 39 个自由度，配摄像头、麦克风与扬声器，支持多语言交流和性格/声音自定义。三家厂商均把 2027 年视为产品落地关键时间点。文章同时盘点中国仿真人偶制造基础（中山、东莞千尤/诱趣/XTDoll、深圳 Fanreal、顺德先纳信、苏州 Zelex、大连 EXDOLL），并提示 A 股材料（TPE/电子皮肤）、传感器、微型电机与谐波减速器环节的潜在供应链机会，但强调目前没有公开证据显示相关公司已进入 Lovense、RealDoll 或 Realbotix 供应链。",
+    "reason": "AI 伴侣机器人赛道的新报道方，补充 Realbotix Echo 与 RealDoll Tanya AI 的 2027 落地时间表及中国供应链图谱，是竞品与产业链双重参考。",
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "2026-12-24-aheadform-huakong-funding-owxo",
+    "date": "2026-12-24",
+    "source": "投融周报（转载）",
+    "sourceUrl": "https://gupiao.owxo.com/cms/caijingyaowen/6439.html",
+    "score": 64,
+    "eventId": "aheadform-huakong-funding",
+    "companies": [
+      "aheadform"
+    ],
+    "title": "首形科技宣布完成数亿元新一轮融资（报道标注 A1 轮）：华控基金与某互联网大厂联合领投",
+    "summary": "投融周报转载消息：超高仿生情感交互机器人企业首形科技（AheadForm）宣布完成数亿元人民币融资，报道标注为 A1 轮，由华控基金及某互联网大厂联合领投，嘉御资本、鹏瑞基金、亦庄国投、上海半导体产投等参与。注意：本轮投资方与 2026 年 4 月已收录的 A1 轮（清科报道）完全不同，可能为最新一轮融资的标注差异，具体轮次口径待官方确认。",
+    "reason": "仿生表情头部赛道的又一笔数亿元级融资信号，尽管来源为转载聚合站、轮次标注与 4 月 A1 轮存在冲突，但投资方名单差异显著，作为赛道热度线索收录并标注口径待核。",
+    "collectedAt": "2026-12-25"
+  },
+  {
     "id": "2026-12-22-zhiyuan-bionic-investment-xincai",
     "date": "2026-12-22",
     "source": "新浪财经",

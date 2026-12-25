@@ -35,6 +35,15 @@
     "blurb": "哥大 Hod Lipson 实验室血统，专攻「先把一张脸做好」：200+ 微表情节点、0.5mm 精度硅胶皮肤、情绪基座模型 CharacterMind，累计 7 轮融资。",
     "timeline": [
       {
+        "id": "2026-12-24-aheadform-huakong-funding-owxo",
+        "date": "2026-12-24",
+        "title": "首形科技宣布完成数亿元新一轮融资（报道标注 A1 轮）：华控基金与某互联网大厂联合领投",
+        "source": "投融周报（转载）",
+        "sourceUrl": "https://gupiao.owxo.com/cms/caijingyaowen/6439.html",
+        "score": 64,
+        "eventId": "aheadform-huakong-funding"
+      },
+      {
         "id": "2026-12-22-zhiyuan-bionic-investment-xincai",
         "date": "2026-12-22",
         "title": "智元资本局：一年投资 15 家创企，数字华夏、首形科技两大仿生本体在列",
@@ -266,6 +275,24 @@
     ],
     "blurb": "港股「人形机器人第一股」（9880.HK），2026 年 6 月以消费级品牌「优世界」切入情感陪伴：U1 系列 88 自由度、医用级硅胶皮肤、Resonance-LM 情感大模型，订单破 1.3 万台。",
     "timeline": [
+      {
+        "id": "2026-12-25-ubtech-molly-tea-flagship-sse",
+        "date": "2026-12-25",
+        "title": "上证报：优必选机器人茶饮旗舰店细节——U1 Pro 搭载情感大模型与顾客互动，悟空机器人提供趣味问答",
+        "source": "上证报中国证券网（搜狐）",
+        "sourceUrl": "https://m.sohu.com/a/1119621092_120988576",
+        "score": 72,
+        "eventId": "ubtech-molly-tea-flagship"
+      },
+      {
+        "id": "2026-12-24-ubtech-molly-tea-flagship-fund",
+        "date": "2026-12-24",
+        "title": "优必选联合茉莉奶白打造全球首家机器人茶饮旗舰店：U1 Pro 负责情感交互，12 月 28 日开业",
+        "source": "中国基金报（东方财富）",
+        "sourceUrl": "https://wap.eastmoney.com/a/202612243963676180.html",
+        "score": 78,
+        "eventId": "ubtech-molly-tea-flagship"
+      },
       {
         "id": "2026-12-22-ubtech-yongda-order-zssec-163",
         "date": "2026-12-22",
@@ -1517,6 +1544,15 @@
     ],
     "blurb": "上市公司（TSX-V: XBOT），模块化换脸+可插自家 LLM 的开放路线；客户含爱立信 6G 演示、美国学区，CES 2026 完成两台机器人两小时无脚本对话。",
     "timeline": [
+      {
+        "id": "2026-12-24-ai-companion-supply-chain-163",
+        "date": "2026-12-24",
+        "title": "网易深度：AI 伴侣机器人 2027 年集中落地，Realbotix Echo 全身版 39 自由度，中国供应链卡位材料与驱动",
+        "source": "网易（侦察鸡）",
+        "sourceUrl": "https://www.163.com/dy/article/LEUCGKG10515L7KT.html",
+        "score": 72,
+        "eventId": "ai-companion-robot-landscape"
+      },
       {
         "id": "2026-12-17-realbotix-series1-eejournal",
         "date": "2026-12-17",
