@@ -276,12 +276,39 @@
     "blurb": "港股「人形机器人第一股」（9880.HK），2026 年 6 月以消费级品牌「优世界」切入情感陪伴：U1 系列 88 自由度、医用级硅胶皮肤、Resonance-LM 情感大模型，订单破 1.3 万台。",
     "timeline": [
       {
+        "id": "2026-12-28-ubtech-molly-tea-opening-sohu",
+        "date": "2026-12-28",
+        "title": "开业日实报：全球首家具身智能机器人茶饮旗舰店 12 月 28 日正式开门营业",
+        "source": "搜狐科技",
+        "sourceUrl": "https://m.sohu.com/a/1120818552_114778",
+        "score": 68,
+        "eventId": "ubtech-molly-tea-flagship"
+      },
+      {
+        "id": "2026-12-25-ubtech-molly-tea-21cbh",
+        "date": "2026-12-25",
+        "title": "21世纪经济报道：U1 Pro「凌夜」任体验官，张钜算夜间经济账——通宵营业或零增投增收 30%",
+        "source": "21世纪经济报道（腾讯新闻）",
+        "sourceUrl": "https://news.qq.com/rain/a/20261225A0C1AZ00",
+        "score": 76,
+        "eventId": "ubtech-molly-tea-flagship"
+      },
+      {
         "id": "2026-12-25-ubtech-molly-tea-flagship-sse",
         "date": "2026-12-25",
         "title": "上证报：优必选机器人茶饮旗舰店细节——U1 Pro 搭载情感大模型与顾客互动，悟空机器人提供趣味问答",
         "source": "上证报中国证券网（搜狐）",
         "sourceUrl": "https://m.sohu.com/a/1119621092_120988576",
         "score": 72,
+        "eventId": "ubtech-molly-tea-flagship"
+      },
+      {
+        "id": "2026-12-24-ubtech-molly-tea-stdaily",
+        "date": "2026-12-24",
+        "title": "科技日报实地探访：U1 Pro 搭载 Resonance-LM 情感大模型出任门店「具身智能体验官」",
+        "source": "科技日报（中国科技网）",
+        "sourceUrl": "https://www.stdaily.com/web/gdxw/2026-12/24/content_635751.html",
+        "score": 82,
         "eventId": "ubtech-molly-tea-flagship"
       },
       {
@@ -1020,6 +1047,15 @@
     ],
     "blurb": "清华系团队，N2 以 3.99 万低价+连续后空翻破圈，仿生命线「小诺」（32 面部自由度、铂金硅胶）曾登春晚；「小月」001 号京东首拍 11.08 万元。",
     "timeline": [
+      {
+        "id": "2026-12-26-ces-2027-preview-163",
+        "date": "2026-12-26",
+        "title": "CES 2027 前瞻：机器人展商约 700 家、中国超 260 家，松延动力等本体厂参展，情感陪伴类约占 15%",
+        "source": "霞光社（网易）",
+        "sourceUrl": "https://www.163.com/dy/article/LF3RVBQA05318W1H.html",
+        "score": 70,
+        "eventId": "ces-2027-preview"
+      },
       {
         "id": "2026-12-20-noetix-xhead1-fullbody-qq",
         "date": "2026-12-20",
