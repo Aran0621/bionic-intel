@@ -276,12 +276,48 @@
     "blurb": "港股「人形机器人第一股」（9880.HK），2026 年 6 月以消费级品牌「优世界」切入情感陪伴：U1 系列 88 自由度、医用级硅胶皮肤、Resonance-LM 情感大模型，订单破 1.3 万台。",
     "timeline": [
       {
+        "id": "2026-12-29-ubtech-yancheng-bid-eastmoney",
+        "date": "2026-12-29",
+        "title": "优必选中标 2.44 亿元长三角群体智能核心标段，将规模化交付含超仿生在内的多构型人形机器人集群",
+        "source": "界面新闻（东方财富）",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612293966735267.html?jumph5=1",
+        "score": 78,
+        "eventId": "ubtech-yancheng-bid"
+      },
+      {
+        "id": "2026-12-28-ubtech-molly-tea-36kr",
+        "date": "2026-12-28",
+        "title": "36氪：全球首家具身智能机器人茶饮旗舰店开业，优必选测试线下门店商业化路径",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/p/4131369112790528",
+        "score": 80,
+        "eventId": "ubtech-molly-tea-flagship"
+      },
+      {
+        "id": "2026-12-28-ubtech-molly-tea-bbtnews",
+        "date": "2026-12-28",
+        "title": "北京商报：茉莉奶白具身智能机器人旗舰店落地深圳，127㎡ 门店机器人各司其职",
+        "source": "北京商报（东方财富）",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965532247.html",
+        "score": 75,
+        "eventId": "ubtech-molly-tea-flagship"
+      },
+      {
         "id": "2026-12-28-ubtech-molly-tea-opening-sohu",
         "date": "2026-12-28",
         "title": "开业日实报：全球首家具身智能机器人茶饮旗舰店 12 月 28 日正式开门营业",
         "source": "搜狐科技",
         "sourceUrl": "https://m.sohu.com/a/1120818552_114778",
         "score": 68,
+        "eventId": "ubtech-molly-tea-flagship"
+      },
+      {
+        "id": "2026-12-27-ubtech-molly-tea-chinanews-gd",
+        "date": "2026-12-27",
+        "title": "中新网广东实地探店：茉莉奶白×优必选机器人茶饮旗舰店，Walker C1 迎宾、U1 Pro 做体验官",
+        "source": "中国新闻网·广东",
+        "sourceUrl": "http://www.gd.chinanews.com.cn/2026/2026-12-27/451429.shtml",
+        "score": 82,
         "eventId": "ubtech-molly-tea-flagship"
       },
       {
@@ -1581,6 +1617,15 @@
     "blurb": "上市公司（TSX-V: XBOT），模块化换脸+可插自家 LLM 的开放路线；客户含爱立信 6G 演示、美国学区，CES 2026 完成两台机器人两小时无脚本对话。",
     "timeline": [
       {
+        "id": "2026-12-28-realbotix-sally-school-periskopi",
+        "date": "2026-12-28",
+        "title": "Realbotix 机器人「Sally」进纽约州高中课堂引争议：州教育部关切学生数据隐私，项目暂停",
+        "source": "Periskopi",
+        "sourceUrl": "https://periskopi.com/en/2026/12/ces-robots-happened-sally-jennie-atlas",
+        "score": 68,
+        "eventId": "realbotix-sally-school-pushback"
+      },
+      {
         "id": "2026-12-24-ai-companion-supply-chain-163",
         "date": "2026-12-24",
         "title": "网易深度：AI 伴侣机器人 2027 年集中落地，Realbotix Echo 全身版 39 自由度，中国供应链卡位材料与驱动",
@@ -2023,6 +2068,24 @@
     ],
     "blurb": "创始人 Jim Lu 2002 年入行机器人、2024 年创立 Figurobot，自研微型力矩关节；FR-NIA 以 2mm 仿生硅胶脸 + 10 个面颈部自由度切入桌面陪伴场景，Kickstarter 早鸟价 599 美元起。",
     "timeline": [
+      {
+        "id": "2026-12-28-figurobot-prea-ifeng",
+        "date": "2026-12-28",
+        "title": "灵童机器人完成新一轮 Pre-A 轮融资，年内累计 2 轮亿元级，28cm 仿生机器人 FR-NIA 可做 50 余种表情",
+        "source": "凤凰网科技",
+        "sourceUrl": "https://tech.ifeng.com/c/8zE2H9aPFfx",
+        "score": 75,
+        "eventId": "figurobot-prea-funding"
+      },
+      {
+        "id": "2026-12-28-figurobot-prea-iyiou",
+        "date": "2026-12-28",
+        "title": "亿欧：灵童机器人 Pre-A 轮融资落定，资金投向微型人形机器人研发与产业化",
+        "source": "亿欧",
+        "sourceUrl": "https://www.iyiou.com/news/202612281150689",
+        "score": 72,
+        "eventId": "figurobot-prea-funding"
+      },
       {
         "id": "2026-10-19-figurobot-frnia-yahoo",
         "date": "2026-10-19",
