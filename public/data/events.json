@@ -1,11 +1,106 @@
 [
   {
+    "id": "ces-2027-preview",
+    "title": "韩国先驱报：韩中巨头 CES 2027 人形机器人对垒，智元将展出 21 自由度灵巧手",
+    "date": "2026-12-29",
+    "heat": 99,
+    "reportCount": 5,
+    "sources": [
+      "The Korea Herald",
+      "Robotico",
+      "澎湃新闻",
+      "Origin of Bots",
+      "霞光社（网易）"
+    ],
+    "companies": [
+      "noetix",
+      "engineered-arts",
+      "realbotix"
+    ],
+    "items": [
+      {
+        "id": "2026-12-27-ces-2027-preview-koreaherald",
+        "date": "2026-12-27",
+        "source": "The Korea Herald",
+        "sourceUrl": "https://www.koreaherald.com/article/10980937",
+        "score": 80,
+        "eventId": "ces-2027-preview",
+        "companies": [],
+        "title": "韩国先驱报：韩中巨头 CES 2027 人形机器人对垒，智元将展出 21 自由度灵巧手",
+        "summary": "The Korea Herald 报道 CES 2027（2027 年 1 月 6-9 日，拉斯维加斯）人形机器人格局：LG 将首次展示双足版 CLOiD，此前已在田纳西州洗衣机工厂测试搬运顶板，计划 2027 年下半年起向高校与机构客户供货；起亚将发布现代汽车集团 Atlas 物流战略并 unveil 一款新机器人。中国展商方面，银河通用将展出获奖的 ET1 人形机器人，智元将带来 21 自由度灵巧手，宇树将展示 G1；Counterpoint 数据显示智元与宇树合计占 2026 年三季度全球人形机器人出货量的 55%。",
+        "reason": "A 级英文主流媒体对 CES 2027 人形机器人阵营的盘点，含中国厂商参展清单与份额数据。",
+        "collectedAt": "2026-12-30"
+      },
+      {
+        "id": "2026-12-29-ces-2027-preview-robotico",
+        "date": "2026-12-29",
+        "source": "Robotico",
+        "sourceUrl": "https://robotico.market/news/ces-2027-humanoid-robots-a-guide-to-exhibitors-booths-and-livestreams",
+        "score": 78,
+        "eventId": "ces-2027-preview",
+        "companies": [
+          "noetix",
+          "engineered-arts",
+          "realbotix"
+        ],
+        "title": "Robotico CES 2027 人形机器人观展指南：松延动力、Realbotix 设展台，Ameca 将为京瓷展位导览",
+        "summary": "Robotico 发布截至 12 月 29 日的 CES 2027 人形机器人展商指南：北馆 Noetix Robotics（松延动力）展位 12335、Realbotix 展位 12734 计划展出 Series 1 人形机器人；西馆京瓷展位 6401 将由 Engineered Arts 的 Ameca 担任导览；宇树展位 13331 将于 1 月 6 日上午 11 点进行 G1 与 H2-X 协同演示；LG 在中央馆 21108 揭晓双足 CLOiD；此外还有 NEURA 4NE1/MiPA、Enchanted Tools Mirokaï 等分布于各馆，并附会议直播场次信息。",
+        "reason": "展位级清单确认松延动力、Realbotix、Ameca 三家赛道内厂商的 CES 2027 参展坐标。",
+        "collectedAt": "2026-12-30"
+      },
+      {
+        "id": "2026-12-28-ces-2027-preview-thepaper",
+        "date": "2026-12-28",
+        "source": "澎湃新闻",
+        "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34798504",
+        "score": 78,
+        "eventId": "ces-2027-preview",
+        "companies": [],
+        "title": "澎湃 CES 2027 前瞻：物理 AI 成主线，银河通用 ET1 获机器人类最佳创新奖，行业迎商业化落地大考",
+        "summary": "澎湃新闻 CES 2027 前瞻：CTA 专门成立机器人工作组，成员包括 Agility、波士顿动力、LG 电子、英伟达、西门子等；南馆新设 AI 基础设施与先进制造专区，集中展出伺服、灵巧手、传感器等上游供应链产品。银河通用 Galbot ET1 获本届 CES 机器人类最佳创新奖，可通过实时视觉观察学习人类动作、无需预录数据或动捕。Counterpoint 数据显示 2026 年上半年全球人形机器人出货超 2.2 万台、同比增近 300%，文娱商演与科教数采合计占六成以上。报道判断 2027 年关键词不再是「像人」，而是「能用、敢用、持续用」。",
+        "reason": "权威媒体对 CES 2027 机器人板块的定调报道，为展会期间仿生赛道跟踪提供基准。",
+        "collectedAt": "2026-12-29"
+      },
+      {
+        "id": "2026-12-28-ces-2027-preview-originofbots",
+        "date": "2026-12-28",
+        "source": "Origin of Bots",
+        "sourceUrl": "https://www.originofbots.com/articles/ces-humanoid-robots-who-is-showing-what-and-when",
+        "score": 76,
+        "eventId": "ces-2027-preview",
+        "companies": [
+          "realbotix"
+        ],
+        "title": "Origin of Bots：五家厂商官方确认 CES 2027 人形机器人计划，Realbotix 将携新 Echo 产品线每日实机演示",
+        "summary": "Origin of Bots 按官方新闻稿核实五家确认参展 CES 2027 的人形机器人厂商：LG 将于 1 月 5 日 World Premiere 首发双足 CLOiD；Agility 于 1 月 6 日上午 10:30 全球首发 Digit 5（展位 10502）；Realbotix 回归参展（北馆展位 12734），每日实机演示 AI 人形机器人、交互式 AI 与视觉系统，并带来细节尚未公布的新产品线 Echo；普渡 D9 北美首秀（展位 13306）；WIRobotics 首次公开展示轮式全身机器人 ALLEX-02（52 自由度，展位 40708）。",
+        "reason": "基于厂商官方新闻稿核实的参展清单，确认 Realbotix 新 Echo 产品线将在 CES 2027 亮相。",
+        "collectedAt": "2026-12-30"
+      },
+      {
+        "id": "2026-12-26-ces-2027-preview-163",
+        "date": "2026-12-26",
+        "source": "霞光社（网易）",
+        "sourceUrl": "https://www.163.com/dy/article/LF3RVBQA05318W1H.html",
+        "score": 70,
+        "eventId": "ces-2027-preview",
+        "companies": [
+          "noetix"
+        ],
+        "title": "CES 2027 前瞻：机器人展商约 700 家、中国超 260 家，松延动力等本体厂参展，情感陪伴类约占 15%",
+        "summary": "霞光社 CES 2027 前瞻报道：截至 12 月 15 日，已登记参展商 4267 家，其中中国展商（含港澳台）1395 家，仅深圳就有 421 家；机器人相关展商约 700 家，中国企业超过 260 家，宇树、智元、松延动力、星动纪元、加速进化等本体厂商参展。在参展的中国机器人本体企业中，情感陪伴类约占 15%、庭院户外约 13%，合计近三成；科沃斯 LilMilo、可以科技 Loona、乐享科技元点 Zeroth Bridge 等情感陪伴新品将亮相，物理 AI 成为本届 CES 最受关注的赛道之一。",
+        "reason": "CES 2027 开展前的结构化盘点，确认松延动力参展及情感陪伴类占比数据，为跟踪仿生赛道在 CES 的亮相提供索引。",
+        "collectedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "ubtech-molly-tea-flagship",
-    "title": "中新网广东实地探店：茉莉奶白×优必选机器人茶饮旗舰店，Walker C1 迎宾、U1 Pro 做体验官",
+    "title": "扬子晚报现场报道：茉莉奶白×优必选「未来茶境」旗舰店开业，127㎡ 空间多形态机器人矩阵上岗",
     "date": "2026-12-28",
     "heat": 99,
-    "reportCount": 8,
+    "reportCount": 9,
     "sources": [
+      "扬子晚报",
       "中国新闻网·广东",
       "科技日报（中国科技网）",
       "36氪",
@@ -19,6 +114,21 @@
       "ubtech"
     ],
     "items": [
+      {
+        "id": "2026-12-28-ubtech-molly-tea-yangtse",
+        "date": "2026-12-28",
+        "source": "扬子晚报",
+        "sourceUrl": "https://www.yangtse.com/news/sh/202612/t20261228_426767.html",
+        "score": 82,
+        "eventId": "ubtech-molly-tea-flagship",
+        "companies": [
+          "ubtech"
+        ],
+        "title": "扬子晚报现场报道：茉莉奶白×优必选「未来茶境」旗舰店开业，127㎡ 空间多形态机器人矩阵上岗",
+        "summary": "扬子晚报（紫牛新闻）开业当天现场报道：门店位于深圳南山区留仙洞优必选机器人大厦，127㎡ 以「东方摩登」为主题；Walker C1 带来开业舞表演，机械臂完成落杯、落冰、贴杯，仿生机器人回应提问，悟空机器人语音互动，克鲁泽导览机器人门口迎客；店员承担基础出杯，机器人补充点单、沟通与情感连接；门店采用「未来茶饮师：人机共创服务」模式，部分机器人交互功能将分阶段迭代上线。",
+        "reason": "A 级权威媒体开业日现场稿，补充门店动线与消费者打卡反馈的一手观察。",
+        "collectedAt": "2026-12-30"
+      },
       {
         "id": "2026-12-27-ubtech-molly-tea-chinanews-gd",
         "date": "2026-12-27",
@@ -746,6 +856,68 @@
     ]
   },
   {
+    "id": "figurobot-prea-funding",
+    "title": "新京报：灵童机器人完成新一轮 Pre-A 融资，聚焦微型人形机器人与仿生交互",
+    "date": "2026-12-28",
+    "heat": 98,
+    "reportCount": 3,
+    "sources": [
+      "新京报",
+      "凤凰网科技",
+      "亿欧"
+    ],
+    "companies": [
+      "figurobot"
+    ],
+    "items": [
+      {
+        "id": "2026-12-28-figurobot-prea-bjnews",
+        "date": "2026-12-28",
+        "source": "新京报",
+        "sourceUrl": "https://www.bjnews.com.cn/detail/1798447971129907.html",
+        "score": 84,
+        "eventId": "figurobot-prea-funding",
+        "companies": [
+          "figurobot"
+        ],
+        "title": "新京报：灵童机器人完成新一轮 Pre-A 融资，聚焦微型人形机器人与仿生交互",
+        "summary": "新京报报道，灵童机器人（FIGUROBOT）近日完成新一轮 Pre-A 轮融资，投资机构包括清智资本、西湖科创投等，鞍羽资本担任长期独家财务顾问；截至 2026 年 12 月，公司年内已累计完成 2 轮亿元级融资。公司以微型人形机器人切入个人消费、仿生交互与具身智能研发场景：约 60cm 桌面级人形机器人念 FR 02 具备全身运动及个性化定制能力；28cm 仿生机器人 FR-NIA 拥有 10 个面部与颈部自由度，可实现 50 余种表情及多模态交互；科研版 FR-R1 拥有 27 个自由度，支持仿真、强化学习与二次开发。",
+        "reason": "A 级主流财经媒体确认融资口径，FR-NIA 仿生表情参数与赛道直接相关。",
+        "collectedAt": "2026-12-30"
+      },
+      {
+        "id": "2026-12-28-figurobot-prea-ifeng",
+        "date": "2026-12-28",
+        "source": "凤凰网科技",
+        "sourceUrl": "https://tech.ifeng.com/c/8zE2H9aPFfx",
+        "score": 75,
+        "eventId": "figurobot-prea-funding",
+        "companies": [
+          "figurobot"
+        ],
+        "title": "灵童机器人完成新一轮 Pre-A 轮融资，年内累计 2 轮亿元级，28cm 仿生机器人 FR-NIA 可做 50 余种表情",
+        "summary": "凤凰网科技报道，灵童机器人（FIGUROBOT）完成新一轮 Pre-A 轮融资，投资方包括清智资本、西湖科创投，鞍羽资本任长期独家财务顾问；截至 2026 年 12 月年内已累计完成 2 轮亿元级融资。公司三条产品线：约 60cm 桌面级人形机器人念 FR 02；28cm 仿生机器人 FR-NIA，拥有 10 个面部与颈部自由度、可实现 50 余种表情及多模态交互；科研版 FR-R1 拥有 27 个自由度。产品已进入美国纽约机器人 6S 店及日本东京、大阪、福冈等地茑屋书店等线下渠道。",
+        "reason": "桌面仿生表情机器人赛道少见的连续融资，FR-NIA 表情自由度参数披露具体。",
+        "collectedAt": "2026-12-29"
+      },
+      {
+        "id": "2026-12-28-figurobot-prea-iyiou",
+        "date": "2026-12-28",
+        "source": "亿欧",
+        "sourceUrl": "https://www.iyiou.com/news/202612281150689",
+        "score": 72,
+        "eventId": "figurobot-prea-funding",
+        "companies": [
+          "figurobot"
+        ],
+        "title": "亿欧：灵童机器人 Pre-A 轮融资落定，资金投向微型人形机器人研发与产业化",
+        "summary": "亿欧报道，灵童机器人（FIGUROBOT）完成新一轮 Pre-A 轮融资，清智资本、西湖科创投等参投，鞍羽资本担任长期独家财务顾问，本轮资金用于微型人形机器人、具身智能及相关生态的技术研发与业务拓展。公司以微型人形机器人切入个人消费与仿生交互场景，自研集成电机、精密齿轮传动、驱动控制及双编码器的微型力矩关节模组，并与清华大学、上海交通大学、复旦大学等高校及科研机构开展合作。",
+        "reason": "财经媒体交叉验证融资信息，补充自研微型力矩关节模组的技术底座。",
+        "collectedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "ubtech-u1-launch",
     "title": "优必选发布 U1 系列仿生陪伴机器人：11.98 万至 99 万元，称很可能进入乙游赛道",
     "date": "2026-06-30",
@@ -1039,6 +1211,19 @@
         "summary": "中新社报道，12 月 29 日智元发布人形机器人 NORA（诺拉），定位「全球首个具身偶像」：身高 174 厘米、体重 49 公斤，借助数十个电机驱动的面部「肌群」可做出 30 余种微表情，与人交谈时眼神、表情和肢体动作随谈话内容变化；能跳弗拉门戈、华尔兹、芭蕾等 30 余种舞蹈，还会弹钢琴、走 T 台；此次亮相为概念版，商用版预计明年推出。报道同时盘点机器人「造星」赛道：数字华夏 7 月推出仿生机器人歌手「夏澜 Ruta」与真人歌手同台献唱，未来或涉足演唱会驻唱、品牌代言。",
         "reason": "央媒报道的超拟人赛道标志性发布，兼梳理国内机器人偶像化竞争格局。",
         "collectedAt": "2026-12-29"
+      },
+      {
+        "id": "2026-12-29-zhiyuan-nora-shobserver",
+        "date": "2026-12-29",
+        "source": "上观新闻",
+        "sourceUrl": "https://www.shobserver.cn/news/detail?id=1238838",
+        "score": 85,
+        "eventId": "zhiyuan-nora-launch",
+        "companies": [],
+        "title": "上观新闻：智元发布超拟人高阶智能机器人 NORA「诺拉」，全身 103 自由度、明年可购买",
+        "summary": "上观新闻报道智元 12 月 29 日发布的 NORA（诺拉）完整参数：身高 174 厘米、体重 49 公斤，配 21 自由度灵巧手时全身 103 个自由度，为行业首个全身自由度破百的超拟人机器人；MyoDrive 拟人肌腱动力系统峰值推力 8000N、响应小于 50ms；双旋并联「芭蕾腰」5 自由度（腰围缩 26%）、直旋串联「超纤腿」6 自由度；头部 29 个自由度、40 余组面部肌群、30 余种微表情（响应小于 200ms），20 麦 720° 听觉中文唤醒率 99.33%；AGILE 全身运控 + WITA-Omni 全模态交互 + GO-3 Preview 三模型协同，面向文娱、零售场景，商用版预计 2027 年推出。",
+        "reason": "官方合作口径的完整参数披露稿，补足 NORA 聚簇的硬件与交互指标细节。",
+        "collectedAt": "2026-12-30"
       },
       {
         "id": "2026-12-29-zhiyuan-nora-jfdaily",
@@ -1961,50 +2146,6 @@
     ]
   },
   {
-    "id": "ces-2027-preview",
-    "title": "澎湃 CES 2027 前瞻：物理 AI 成主线，银河通用 ET1 获机器人类最佳创新奖，行业迎商业化落地大考",
-    "date": "2026-12-28",
-    "heat": 85,
-    "reportCount": 2,
-    "sources": [
-      "澎湃新闻",
-      "霞光社（网易）"
-    ],
-    "companies": [
-      "noetix"
-    ],
-    "items": [
-      {
-        "id": "2026-12-28-ces-2027-preview-thepaper",
-        "date": "2026-12-28",
-        "source": "澎湃新闻",
-        "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34798504",
-        "score": 78,
-        "eventId": "ces-2027-preview",
-        "companies": [],
-        "title": "澎湃 CES 2027 前瞻：物理 AI 成主线，银河通用 ET1 获机器人类最佳创新奖，行业迎商业化落地大考",
-        "summary": "澎湃新闻 CES 2027 前瞻：CTA 专门成立机器人工作组，成员包括 Agility、波士顿动力、LG 电子、英伟达、西门子等；南馆新设 AI 基础设施与先进制造专区，集中展出伺服、灵巧手、传感器等上游供应链产品。银河通用 Galbot ET1 获本届 CES 机器人类最佳创新奖，可通过实时视觉观察学习人类动作、无需预录数据或动捕。Counterpoint 数据显示 2026 年上半年全球人形机器人出货超 2.2 万台、同比增近 300%，文娱商演与科教数采合计占六成以上。报道判断 2027 年关键词不再是「像人」，而是「能用、敢用、持续用」。",
-        "reason": "权威媒体对 CES 2027 机器人板块的定调报道，为展会期间仿生赛道跟踪提供基准。",
-        "collectedAt": "2026-12-29"
-      },
-      {
-        "id": "2026-12-26-ces-2027-preview-163",
-        "date": "2026-12-26",
-        "source": "霞光社（网易）",
-        "sourceUrl": "https://www.163.com/dy/article/LF3RVBQA05318W1H.html",
-        "score": 70,
-        "eventId": "ces-2027-preview",
-        "companies": [
-          "noetix"
-        ],
-        "title": "CES 2027 前瞻：机器人展商约 700 家、中国超 260 家，松延动力等本体厂参展，情感陪伴类约占 15%",
-        "summary": "霞光社 CES 2027 前瞻报道：截至 12 月 15 日，已登记参展商 4267 家，其中中国展商（含港澳台）1395 家，仅深圳就有 421 家；机器人相关展商约 700 家，中国企业超过 260 家，宇树、智元、松延动力、星动纪元、加速进化等本体厂商参展。在参展的中国机器人本体企业中，情感陪伴类约占 15%、庭院户外约 13%，合计近三成；科沃斯 LilMilo、可以科技 Loona、乐享科技元点 Zeroth Bridge 等情感陪伴新品将亮相，物理 AI 成为本届 CES 最受关注的赛道之一。",
-        "reason": "CES 2027 开展前的结构化盘点，确认松延动力参展及情感陪伴类占比数据，为跟踪仿生赛道在 CES 的亮相提供索引。",
-        "collectedAt": "2026-12-28"
-      }
-    ]
-  },
-  {
     "id": "ai-companion-robot-landscape",
     "title": "虎嗅：亲密关系正在成为一门 AI 生意——U1 唇形延迟与 AI 娃娃交互瓶颈",
     "date": "2026-12-24",
@@ -2584,52 +2725,6 @@
     ]
   },
   {
-    "id": "figurobot-prea-funding",
-    "title": "灵童机器人完成新一轮 Pre-A 轮融资，年内累计 2 轮亿元级，28cm 仿生机器人 FR-NIA 可做 50 余种表情",
-    "date": "2026-12-28",
-    "heat": 82,
-    "reportCount": 2,
-    "sources": [
-      "凤凰网科技",
-      "亿欧"
-    ],
-    "companies": [
-      "figurobot"
-    ],
-    "items": [
-      {
-        "id": "2026-12-28-figurobot-prea-ifeng",
-        "date": "2026-12-28",
-        "source": "凤凰网科技",
-        "sourceUrl": "https://tech.ifeng.com/c/8zE2H9aPFfx",
-        "score": 75,
-        "eventId": "figurobot-prea-funding",
-        "companies": [
-          "figurobot"
-        ],
-        "title": "灵童机器人完成新一轮 Pre-A 轮融资，年内累计 2 轮亿元级，28cm 仿生机器人 FR-NIA 可做 50 余种表情",
-        "summary": "凤凰网科技报道，灵童机器人（FIGUROBOT）完成新一轮 Pre-A 轮融资，投资方包括清智资本、西湖科创投，鞍羽资本任长期独家财务顾问；截至 2026 年 12 月年内已累计完成 2 轮亿元级融资。公司三条产品线：约 60cm 桌面级人形机器人念 FR 02；28cm 仿生机器人 FR-NIA，拥有 10 个面部与颈部自由度、可实现 50 余种表情及多模态交互；科研版 FR-R1 拥有 27 个自由度。产品已进入美国纽约机器人 6S 店及日本东京、大阪、福冈等地茑屋书店等线下渠道。",
-        "reason": "桌面仿生表情机器人赛道少见的连续融资，FR-NIA 表情自由度参数披露具体。",
-        "collectedAt": "2026-12-29"
-      },
-      {
-        "id": "2026-12-28-figurobot-prea-iyiou",
-        "date": "2026-12-28",
-        "source": "亿欧",
-        "sourceUrl": "https://www.iyiou.com/news/202612281150689",
-        "score": 72,
-        "eventId": "figurobot-prea-funding",
-        "companies": [
-          "figurobot"
-        ],
-        "title": "亿欧：灵童机器人 Pre-A 轮融资落定，资金投向微型人形机器人研发与产业化",
-        "summary": "亿欧报道，灵童机器人（FIGUROBOT）完成新一轮 Pre-A 轮融资，清智资本、西湖科创投等参投，鞍羽资本担任长期独家财务顾问，本轮资金用于微型人形机器人、具身智能及相关生态的技术研发与业务拓展。公司以微型人形机器人切入个人消费与仿生交互场景，自研集成电机、精密齿轮传动、驱动控制及双编码器的微型力矩关节模组，并与清华大学、上海交通大学、复旦大学等高校及科研机构开展合作。",
-        "reason": "财经媒体交叉验证融资信息，补充自研微型力矩关节模组的技术底座。",
-        "collectedAt": "2026-12-29"
-      }
-    ]
-  },
-  {
     "id": "robot-emotion-understanding-landscape",
     "title": "机器人大讲堂：雷军蚂蚁抢位「谁能让机器人更懂人」，视觉/语言/生理三条路线盘点",
     "date": "2026-12-16",
@@ -2872,6 +2967,32 @@
         "summary": "电商渠道信息显示，NOETIX 松延动力仿生人形机器人小诺在京东自营上架，活动售价 398,000 元，100% 参与投票的值友认为「值」。小诺定位高仿真情感交互机器人。",
         "reason": "仿生机器人明码标价上架主流电商，商业化进程的直接证据。",
         "collectedAt": "2026-09-29"
+      }
+    ]
+  },
+  {
+    "id": "ccid-2026-humanoid-output",
+    "title": "新华网：赛迪研究院报告确认 2026 年我国人形机器人出货量占全球九成以上，智能仿生机器人出口近 1.7 万台",
+    "date": "2026-12-27",
+    "heat": 80,
+    "reportCount": 1,
+    "sources": [
+      "新华网"
+    ],
+    "companies": [],
+    "items": [
+      {
+        "id": "2026-12-27-ccid-humanoid-2026-news-cn",
+        "date": "2026-12-27",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/tech/20261227/eb2e5874f2d34706bc9238460c4b6c29/c.html",
+        "score": 80,
+        "eventId": "ccid-2026-humanoid-output",
+        "companies": [],
+        "title": "新华网：赛迪研究院报告确认 2026 年我国人形机器人出货量占全球九成以上，智能仿生机器人出口近 1.7 万台",
+        "summary": "新华网报道，中国电子信息产业发展研究院发布《2027 年我国具身智能产业发展形势展望》：2026 年上半年我国人形机器人整机产品突破 400 款、产量超过 4 万台，预计全年产量突破 10 万台，出货量占全球九成以上；伺服电机、精密减速器、传感器等关键零部件加速国产化；2026 年前 9 个月智能仿生机器人出口近 1.7 万台、价值 14.17 亿元。赛迪研究院程楠表示 2027 年产业将进入「算经济账」阶段，工业制造、仓储物流等高价值场景有望率先盈利，2030 年后迎来商业化爆发期。",
+        "reason": "S 级官媒发布的年度产业数据，为仿生机器人赛道提供权威规模基准。",
+        "collectedAt": "2026-12-30"
       }
     ]
   },

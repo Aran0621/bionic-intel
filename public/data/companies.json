@@ -285,6 +285,15 @@
         "eventId": "ubtech-yancheng-bid"
       },
       {
+        "id": "2026-12-28-ubtech-molly-tea-yangtse",
+        "date": "2026-12-28",
+        "title": "扬子晚报现场报道：茉莉奶白×优必选「未来茶境」旗舰店开业，127㎡ 空间多形态机器人矩阵上岗",
+        "source": "扬子晚报",
+        "sourceUrl": "https://www.yangtse.com/news/sh/202612/t20261228_426767.html",
+        "score": 82,
+        "eventId": "ubtech-molly-tea-flagship"
+      },
+      {
         "id": "2026-12-28-ubtech-molly-tea-36kr",
         "date": "2026-12-28",
         "title": "36氪：全球首家具身智能机器人茶饮旗舰店开业，优必选测试线下门店商业化路径",
@@ -1084,6 +1093,15 @@
     "blurb": "清华系团队，N2 以 3.99 万低价+连续后空翻破圈，仿生命线「小诺」（32 面部自由度、铂金硅胶）曾登春晚；「小月」001 号京东首拍 11.08 万元。",
     "timeline": [
       {
+        "id": "2026-12-29-ces-2027-preview-robotico",
+        "date": "2026-12-29",
+        "title": "Robotico CES 2027 人形机器人观展指南：松延动力、Realbotix 设展台，Ameca 将为京瓷展位导览",
+        "source": "Robotico",
+        "sourceUrl": "https://robotico.market/news/ces-2027-humanoid-robots-a-guide-to-exhibitors-booths-and-livestreams",
+        "score": 78,
+        "eventId": "ces-2027-preview"
+      },
+      {
         "id": "2026-12-26-ces-2027-preview-163",
         "date": "2026-12-26",
         "title": "CES 2027 前瞻：机器人展商约 700 家、中国超 260 家，松延动力等本体厂参展，情感陪伴类约占 15%",
@@ -1617,6 +1635,24 @@
     "blurb": "上市公司（TSX-V: XBOT），模块化换脸+可插自家 LLM 的开放路线；客户含爱立信 6G 演示、美国学区，CES 2026 完成两台机器人两小时无脚本对话。",
     "timeline": [
       {
+        "id": "2026-12-29-ces-2027-preview-robotico",
+        "date": "2026-12-29",
+        "title": "Robotico CES 2027 人形机器人观展指南：松延动力、Realbotix 设展台，Ameca 将为京瓷展位导览",
+        "source": "Robotico",
+        "sourceUrl": "https://robotico.market/news/ces-2027-humanoid-robots-a-guide-to-exhibitors-booths-and-livestreams",
+        "score": 78,
+        "eventId": "ces-2027-preview"
+      },
+      {
+        "id": "2026-12-28-ces-2027-preview-originofbots",
+        "date": "2026-12-28",
+        "title": "Origin of Bots：五家厂商官方确认 CES 2027 人形机器人计划，Realbotix 将携新 Echo 产品线每日实机演示",
+        "source": "Origin of Bots",
+        "sourceUrl": "https://www.originofbots.com/articles/ces-humanoid-robots-who-is-showing-what-and-when",
+        "score": 76,
+        "eventId": "ces-2027-preview"
+      },
+      {
         "id": "2026-12-28-realbotix-sally-school-periskopi",
         "date": "2026-12-28",
         "title": "Realbotix 机器人「Sally」进纽约州高中课堂引争议：州教育部关切学生数据隐私，项目暂停",
@@ -1809,6 +1845,15 @@
     ],
     "blurb": "21 年表情机器人老兵：Ameca 以 25 个面部电机与 Tritium 云平台成为全球认知度最高的机器人面孔，部署 200+ 台于迪拜未来博物馆、Sphere 等，2024 年底完成 1000 万美元 A 轮。",
     "timeline": [
+      {
+        "id": "2026-12-29-ces-2027-preview-robotico",
+        "date": "2026-12-29",
+        "title": "Robotico CES 2027 人形机器人观展指南：松延动力、Realbotix 设展台，Ameca 将为京瓷展位导览",
+        "source": "Robotico",
+        "sourceUrl": "https://robotico.market/news/ces-2027-humanoid-robots-a-guide-to-exhibitors-booths-and-livestreams",
+        "score": 78,
+        "eventId": "ces-2027-preview"
+      },
       {
         "id": "2026-12-14-ameca-koid-hub-nyc-eaofficial",
         "date": "2026-12-14",
@@ -2068,6 +2113,15 @@
     ],
     "blurb": "创始人 Jim Lu 2002 年入行机器人、2024 年创立 Figurobot，自研微型力矩关节；FR-NIA 以 2mm 仿生硅胶脸 + 10 个面颈部自由度切入桌面陪伴场景，Kickstarter 早鸟价 599 美元起。",
     "timeline": [
+      {
+        "id": "2026-12-28-figurobot-prea-bjnews",
+        "date": "2026-12-28",
+        "title": "新京报：灵童机器人完成新一轮 Pre-A 融资，聚焦微型人形机器人与仿生交互",
+        "source": "新京报",
+        "sourceUrl": "https://www.bjnews.com.cn/detail/1798447971129907.html",
+        "score": 84,
+        "eventId": "figurobot-prea-funding"
+      },
       {
         "id": "2026-12-28-figurobot-prea-ifeng",
         "date": "2026-12-28",
