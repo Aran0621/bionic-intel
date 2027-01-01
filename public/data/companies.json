@@ -276,6 +276,15 @@
     "blurb": "港股「人形机器人第一股」（9880.HK），2026 年 6 月以消费级品牌「优世界」切入情感陪伴：U1 系列 88 自由度、医用级硅胶皮肤、Resonance-LM 情感大模型，订单破 1.3 万台。",
     "timeline": [
       {
+        "id": "2026-12-29-ubtech-yancheng-bid-jiemian",
+        "date": "2026-12-29",
+        "title": "优必选中标 2.44 亿元盐城「群体智能场景智造基地」核心标段，将交付含超仿生在内的多构型机器人集群",
+        "source": "界面新闻",
+        "sourceUrl": "https://www.jiemian.com/article/15500631.html",
+        "score": 85,
+        "eventId": "ubtech-yancheng-bid"
+      },
+      {
         "id": "2026-12-29-ubtech-yancheng-bid-eastmoney",
         "date": "2026-12-29",
         "title": "优必选中标 2.44 亿元长三角群体智能核心标段，将规模化交付含超仿生在内的多构型人形机器人集群",
@@ -2113,6 +2122,15 @@
     ],
     "blurb": "创始人 Jim Lu 2002 年入行机器人、2024 年创立 Figurobot，自研微型力矩关节；FR-NIA 以 2mm 仿生硅胶脸 + 10 个面颈部自由度切入桌面陪伴场景，Kickstarter 早鸟价 599 美元起。",
     "timeline": [
+      {
+        "id": "2026-12-29-figurobot-prea-huxiu",
+        "date": "2026-12-29",
+        "title": "灵童机器人完成 Pre-A 轮近亿元融资：硬件卖一次，IP 和陪伴如何卖第二次",
+        "source": "虎嗅网",
+        "sourceUrl": "https://www.huxiu.com/article/4918081.html",
+        "score": 80,
+        "eventId": "figurobot-prea-funding"
+      },
       {
         "id": "2026-12-28-figurobot-prea-bjnews",
         "date": "2026-12-28",
